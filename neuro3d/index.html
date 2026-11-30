@@ -52,6 +52,25 @@ canvas.field{width:100%;max-width:340px;display:block;margin:8px auto;background
 .score{font-weight:800;color:var(--pen)}
 .hint{color:var(--muted);font-size:.84rem}
 @media(max-width:900px){body{overflow:auto}.app{height:auto;min-height:100%}.body{grid-template-columns:1fr;grid-template-rows:62vh auto}.panel{border-left:0;border-top:1px solid var(--line)}.ctrl input[type=range]{width:80px}}
+
+.sch{position:absolute;inset:0;z-index:6;display:none;flex-direction:column;background:#0b1224}
+.sch.on{display:flex}
+.sch-top{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:14px}
+.sch-box{position:relative;background:#000;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.sch-box img{border-radius:14px;display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
+.hs{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:2px dashed rgba(255,214,102,.95);background:rgba(255,214,102,.08);cursor:pointer;padding:0;animation:hsp 2s ease-in-out infinite}
+.hs:hover{background:rgba(255,214,102,.3)}
+.hs.on{border:2px solid #5be08f;background:rgba(91,224,143,.18);animation:none}
+.hs:hover,.hs.sel{z-index:3}.hs.sel .tag{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}.hs.sel{box-shadow:0 0 0 4px rgba(255,255,255,.45)}
+.hs .tag{display:none;position:absolute;top:50%;left:36px;transform:translateY(-50%);white-space:nowrap;background:#e9fff1;color:#124b2b;font:800 12px var(--f);padding:4px 10px;border-radius:999px;border:1.5px solid #5be08f;pointer-events:none;max-width:230px;overflow:hidden;text-overflow:ellipsis}
+.hs.on .tag{display:block}
+.hs.left .tag{left:auto;right:36px}
+@keyframes hsp{0%,100%{box-shadow:0 0 0 0 rgba(255,214,102,.5)}50%{box-shadow:0 0 0 7px rgba(255,214,102,0)}}
+.sch-det{flex:none;max-height:38%;overflow:auto;background:var(--paper);border-top:1px solid var(--line);padding:12px 18px 14px}
+.sch-det h3{margin:0 0 4px;font-size:1.05rem;text-transform:none;letter-spacing:0;color:var(--ink)}
+.sch-det p{margin:0 0 6px}
+.sch-det .cl{background:#fff4e0;border-radius:12px;padding:8px 12px;font-size:.9rem}
+.chip.done{border-color:#5be08f;background:#eafaf1}
 </style></head><body>
 <div class="app">
   <div class="top">
@@ -60,6 +79,7 @@ canvas.field{width:100%;max-width:340px;display:block;margin:8px auto;background
   </div>
   <div class="body">
     <div class="stagewrap">
+      <div class="sch" id="sch"><div class="sch-top" id="schTop"><div class="sch-box" id="schBox"></div></div><div class="sch-det" id="schDet"></div></div>
       <div id="stage"></div><div id="labels"></div>
       <div class="hud"><div class="chips" id="views"></div></div>
       <div class="ctrl" id="ctrl"></div>
@@ -71,5 +91,6 @@ canvas.field{width:100%;max-width:340px;display:block;margin:8px auto;background
 <script src="vendor/OrbitControls.js"></script>
 <script src="scene.js"></script>
 <script src="content.js"></script>
+<script src="schemas.js"></script>
 <script src="app.js"></script>
 </body></html>

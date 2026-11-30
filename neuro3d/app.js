@@ -31,6 +31,7 @@ function reset(){
   N3.deep.group.visible=true;cer.group.visible=true;
   glow(deepAll(),false);glow(cerAll(),false);glow([N3.bstem.mesh],false);
   N3.onPick=null;N3.pickables=()=>[];cur=null;
+  schEl.classList.remove("on");$(".hud").style.display="";ctrl.style.display="";
 }
 function ctrlBuild(o){
   ctrl.innerHTML=`<label>Cortex <input type="range" id="c_op" min="0" max="100" value="${Math.round(o.op*100)}"></label>
@@ -475,8 +476,55 @@ ACT.q3d=()=>{const g=QZ.list[QZ.i].go;if(!g)return;setMod(g.mod);
   else if(g.mod==="voies"){VOIES.set(g.path);if(g.path==="vis")VIS.setLes(g.les);else if(g.les!==undefined)PM.setLes(g.les)}
   else if(g.mod==="lcs"){PM.setLes(g.les)}};
 
+
+/* =========================================================
+   6. SCHÉMAS INTERACTIFS
+   ========================================================= */
+const schEl=$("#sch"),schBox=$("#schBox"),schTop=$("#schTop"),schDet=$("#schDet");
+const SCH={id:null,sel:null,done:store.get("n3sch",{}),
+enter(){
+  reset();cur=SCH;schEl.classList.add("on");$(".hud").style.display="none";ctrl.style.display="none";
+  SCH.set(SCH.id||SCHEMAS[0].id);
+},
+get S(){return SCHEMAS.find(s=>s.id===SCH.id)},
+set(id){SCH.id=id;SCH.sel=null;SCH.draw();SCH.render()},
+draw(){
+  const s=SCH.S,d=SCH.done[s.id]||[];
+  schBox.innerHTML=`<img src="${s.img}" alt="${s.titre}">`+s.items.map((it,i)=>`<button class="hs ${d.includes(it.n)?"on":""} ${it.x>55?"left":""}" style="left:${it.x}%;top:${it.y}%" data-a="hs" data-v="${it.n}" aria-label="Zone ${it.n}"><span class="tag">${it.n} · ${it.nom.split(" (")[0]}</span></button>`).join("");
+  SCH.fit();SCH.detail();
+},
+fit(){
+  const s=SCH.S;if(!s)return;const W=schTop.clientWidth-28,H=schTop.clientHeight-28,r=s.w/s.h;
+  let w=W,h=W/r;if(h>H){h=H;w=H*r}
+  schBox.style.width=Math.max(120,w)+"px";schBox.style.height=Math.max(80,h)+"px";
+},
+reveal(n,force){
+  const s=SCH.S,d=SCH.done[s.id]=SCH.done[s.id]||[];
+  if(!d.includes(n))d.push(n);store.set("n3sch",SCH.done);SCH.sel=n;
+  schBox.querySelectorAll(".hs").forEach(b=>{b.classList.toggle("on",d.includes(b.dataset.v));b.classList.toggle("sel",b.dataset.v===n)});
+  SCH.detail();SCH.render();
+},
+detail(){
+  const s=SCH.S,it=s.items.find(x=>x.n===SCH.sel);
+  schDet.innerHTML=it?`<h3>${it.n} · ${it.nom}</h3><p>${it.d}</p>${it.c?`<div class="cl"><b>Clinique :</b> ${it.c}</div>`:""}`:`<p style="margin:0;color:var(--muted)"><b>${s.titre}</b> : clique sur un cercle pointillé pour faire apparaître la réponse et son détail.</p>`;
+  SCH.fit();
+},
+all(on){
+  const s=SCH.S;SCH.done[s.id]=on?s.items.map(i=>i.n):[];store.set("n3sch",SCH.done);SCH.sel=null;SCH.draw();SCH.render();
+},
+render(){
+  const s=SCH.S,d=SCH.done[s.id]||[];
+  let h=`<h2>Schémas interactifs</h2><p class="sub">Les schémas du cours, sans la légende : devine chaque numéro, puis clique sur le cercle pour voir la réponse et son détail.</p><div class="pills">${SCHEMAS.map(x=>chip("schset",x.id,`${x.titre} <small>${(SCH.done[x.id]||[]).length}/${x.items.length}</small>`,x.id===s.id,(SCH.done[x.id]||[]).length===x.items.length?"done":"")).join("")}</div>`;
+  h+=`<div class="card tip">${src("À retenir")}${s.memo}</div>`;
+  h+=`<div class="row"><button class="btn" data-a="schall" data-v="1">Tout révéler</button><button class="btn" data-a="schall" data-v="0">Tout cacher</button><span class="hint">${d.length} / ${s.items.length}</span></div>`;
+  h+=`<h3>Structures</h3><div class="pills">${s.items.map(i=>chip("schhint",i.n,d.includes(i.n)?`${i.n} · ${i.nom.split(" (")[0]}`:i.n,i.n===SCH.sel,d.includes(i.n)?"done":"")).join("")}</div>`;
+  panel.innerHTML=h;
+}};
+ACT.schset=v=>SCH.set(v);ACT.hs=v=>SCH.reveal(v);ACT.schhint=v=>SCH.reveal(v);ACT.schall=v=>SCH.all(v==="1");
+window.addEventListener("resize",()=>{if(cur===SCH)SCH.fit()});
+
 /* ---------- onglets ---------- */
-const MODS={anat:[ANAT,"Anatomie"],vasc:[VASC,"Vascularisation"],voies:[VOIES,"Voies"],nc:[NC,"Nerfs crâniens"],lcs:[LCSM,"LCS"],quiz:[QZ,"Quiz"]};
+const MODS={anat:[ANAT,"Anatomie"],vasc:[VASC,"Vascularisation"],voies:[VOIES,"Voies"],nc:[NC,"Nerfs crâniens"],lcs:[LCSM,"LCS"],sch:[SCH,"Schémas"],quiz:[QZ,"Quiz"]};
 tabsEl.innerHTML=Object.entries(MODS).map(([k,v])=>`<button class="tab" data-a="mod" data-v="${k}" aria-pressed="false">${v[1]}</button>`).join("");
 function setMod(k){
   if(!MODS[k])k="anat";
