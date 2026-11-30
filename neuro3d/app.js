@@ -500,8 +500,10 @@ fit(){
 },
 reveal(n,force){
   const s=SCH.S,d=SCH.done[s.id]=SCH.done[s.id]||[];
-  if(!d.includes(n))d.push(n);store.set("n3sch",SCH.done);SCH.sel=n;
-  schBox.querySelectorAll(".hs").forEach(b=>{b.classList.toggle("on",d.includes(b.dataset.v));b.classList.toggle("sel",b.dataset.v===n)});
+  if(d.includes(n)&&SCH.sel===n){d.splice(d.indexOf(n),1);SCH.sel=null}
+  else{if(!d.includes(n))d.push(n);SCH.sel=n}
+  store.set("n3sch",SCH.done);
+  schBox.querySelectorAll(".hs").forEach(b=>{b.classList.toggle("on",d.includes(b.dataset.v));b.classList.toggle("sel",b.dataset.v===SCH.sel)});
   SCH.detail();SCH.render();
 },
 detail(){
@@ -514,7 +516,7 @@ all(on){
 },
 render(){
   const s=SCH.S,d=SCH.done[s.id]||[];
-  let h=`<h2>Schémas interactifs</h2><p class="sub">Les schémas du cours, sans la légende : devine chaque numéro, puis clique sur le cercle pour voir la réponse et son détail.</p><div class="pills">${SCHEMAS.map(x=>chip("schset",x.id,`${x.titre} <small>${(SCH.done[x.id]||[]).length}/${x.items.length}</small>`,x.id===s.id,(SCH.done[x.id]||[]).length===x.items.length?"done":"")).join("")}</div>`;
+  let h=`<h2>Schémas interactifs</h2><p class="sub">Les schémas du cours, sans la légende : devine chaque numéro, puis clique sur le cercle pour voir la réponse et son détail. Re-clique dessus pour le recacher.</p><div class="pills">${SCHEMAS.map(x=>chip("schset",x.id,`${x.titre} <small>${(SCH.done[x.id]||[]).length}/${x.items.length}</small>`,x.id===s.id,(SCH.done[x.id]||[]).length===x.items.length?"done":"")).join("")}</div>`;
   h+=`<div class="card tip">${src("À retenir")}${s.memo}</div>`;
   h+=`<div class="row"><button class="btn" data-a="schall" data-v="1">Tout révéler</button><button class="btn" data-a="schall" data-v="0">Tout cacher</button><span class="hint">${d.length} / ${s.items.length}</span></div>`;
   h+=`<h3>Structures</h3><div class="pills">${s.items.map(i=>chip("schhint",i.n,d.includes(i.n)?`${i.n} · ${i.nom.split(" (")[0]}`:i.n,i.n===SCH.sel,d.includes(i.n)?"done":"")).join("")}</div>`;
