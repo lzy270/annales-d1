@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cours · Métabolisme phosphocalcique</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="ue4-phosphocalcique.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#l6">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Métabolisme phosphocalcique</h1>
+<div class="sub">Calcium et phosphore · remodelage osseux · PTH · vitamine D · calcitonine · hyperparathyroïdie, carence, ostéoporose</div></div>
+<div class="ref">UE 4<br>Physiologie<br>cours 1</div></header>
+<div class="legend"><span class="A">A</span> à savoir absolument &nbsp; <span class="B">B</span> à comprendre &nbsp;·&nbsp; PTH = parathormone · Ca = calcium · PO₄ = phosphate &nbsp;·&nbsp; Items liés : 125, 267, 268</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><b>Calcémie : 2,2 à 2,6 mmol/L</b>. Seule la forme <b>ionisée</b> agit et est régulée.</li>
+<li><b>99 %</b> du calcium et <b>85 %</b> du phosphore sont dans l'<b>os</b> (hydroxyapatite).</li>
+<li><b>PTH</b> : <b>monte le calcium</b>, <b>baisse le phosphate</b>.</li>
+<li><b>Vitamine D</b> : <b>monte les deux</b>, surtout par l'<b>intestin</b>.</li>
+<li><b>Calcitonine</b> : baisse les deux, rôle mineur.</li>
+<li>Forme <b>dosée</b> : <b>25-OH</b> (foie). Forme <b>active</b> : <b>1,25-(OH)₂</b> (rein, 1α-hydroxylase, activée par la PTH).</li>
+<li>La PTH agit sur l'<b>ostéoblaste</b>, qui active l'ostéoclaste par <b>RANK-L</b> : effet <b>indirect</b>.</li>
+<li><span class="r">Hypercalcémie : ECG</span> (électrocardiogramme) tout de suite, puis <b>doser la PTH</b>.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Où sont le calcium et le phosphore ? <span class="A">A</span></h2>
+<table><tr><th style="width:20%"></th><th>Calcium</th><th>Phosphore</th></tr>
+<tr><td><b>Réserve</b></td><td>1 à 1,5 kg, <b>99 % dans l'os</b></td><td><b>85 % dans l'os</b>, 14 % dans les cellules, 1 % dehors</td></tr>
+<tr><td><b>Sang</b></td><td><b>2,2-2,6 mmol/L</b></td><td><b>0,8-1,4 mmol/L</b>, varie avec les repas et l'heure</td></tr>
+<tr><td><b>Formes</b></td><td><b>Ionisée ≈ 50 %</b> (active), liée à l'albumine ≈ 40 %, complexée ≈ 10 %</td><td>Ionisée 55 %, complexée 35 %, liée 10 %</td></tr>
+<tr><td><b>Rôles</b></td><td>Os, contraction, nerf, coagulation</td><td>Os, <b>ATP</b> (énergie), ADN, membranes</td></tr>
+<tr><td><b>Apport</b></td><td>≈ <b>1 g par jour</b></td><td>≈ 1,4 g par jour, <b>jamais</b> de carence alimentaire</td></tr>
+<tr><td><b>Rein</b></td><td>Réglage fin <b>distal</b></td><td>Réabsorption <b>proximale</b></td></tr></table>
+<div class="box grey nb">Le ronéo donne « 8 % » de calcium lié aux protéines et un apport de phosphore en « mg » : <b>coquilles</b>. Retiens environ <b>40 %</b> et environ <b>1 gramme</b>.<br><b>Albumine basse</b> = fausse hypocalcémie : utiliser la calcémie <b>corrigée</b>, ou mieux, <b>ionisée</b>.</div>
+<div class="grid2"><div class="box red"><h3>⬆️ Hypercalcémie</h3><b>Soif, urines</b> abondantes, déshydratation<br>Nausées, constipation<br><b>Confusion</b>, fatigue<br><b>QT court</b>, risque d'arythmie<br>Chronique : calculs, rein calcifié</div>
+<div class="box blue"><h3>⬇️ Hypocalcémie</h3><b>Fourmis</b> des mains et des lèvres, crampes, <b>tétanie</b>, convulsions<br><b>Trousseau</b> : brassard gonflé → main d'accoucheur<br><b>Chvostek</b> : percuter la joue → la lèvre se contracte<br><b>QT long</b></div></div>
+
+<h2 class="sec"><span class="n">2</span>L'os se refait sans cesse <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="186" viewBox="0 0 690 186" font-family="DejaVu Sans" font-size="10"><defs><marker id="ph" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#334155"/></marker></defs>
+<path d="M0 116H200Q222 116 236 136Q262 158 290 136Q304 116 326 116H690V150H0z" fill="#fde68a" stroke="#a16207"/>
+<path d="M226 108q8-30 40-28q34 0 36 30q-12 26-38 24q-32-2-38-26z" fill="#fca5a5" stroke="#b91c1c"/><g fill="#7f1d1d"><circle cx="248" cy="100" r="5"/><circle cx="264" cy="96" r="5"/><circle cx="280" cy="102" r="5"/></g>
+<g fill="#93c5fd" stroke="#1d4ed8"><rect x="414" y="92" width="24" height="22" rx="4"/><rect x="440" y="92" width="24" height="22" rx="4"/><rect x="466" y="92" width="24" height="22" rx="4"/><rect x="492" y="92" width="24" height="22" rx="4"/></g><g fill="#a78bfa" stroke="#6d28d9"><ellipse cx="110" cy="134" rx="12" ry="5"/><ellipse cx="450" cy="134" rx="12" ry="5"/><ellipse cx="600" cy="134" rx="12" ry="5"/></g>
+<text x="264" y="20" text-anchor="middle" font-weight="bold" fill="#b91c1c">OSTÉOCLASTE : détruit</text><text x="264" y="35" text-anchor="middle">origine sanguine · 4 à 5 semaines</text><text x="264" y="50" text-anchor="middle" fill="#475569">acide + enzymes</text>
+<text x="466" y="20" text-anchor="middle" font-weight="bold" fill="#1d4ed8">OSTÉOBLASTE : construit</text><text x="466" y="35" text-anchor="middle">4 à 6 mois · collagène I</text><text x="466" y="50" text-anchor="middle" fill="#475569">phosphatase alcaline : minéralise</text>
+<text x="86" y="50" text-anchor="middle" font-weight="bold" fill="#6d28d9">OSTÉOCYTE : ressent</text><text x="86" y="65" text-anchor="middle">emmuré, il détecte</text><text x="86" y="80" text-anchor="middle">les contraintes</text><path d="M108 88V124" stroke="#334155" marker-end="url(#ph)"/>
+<path d="M408 74Q350 60 308 80" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#ph)"/><text x="356" y="58" text-anchor="middle" font-weight="bold">RANK-L</text>
+<text x="600" y="64" text-anchor="middle" font-weight="bold" fill="#15803d">Ostéoprotégérine</text><text x="600" y="79" text-anchor="middle">leurre qui capte RANK-L :</text><text x="600" y="94" text-anchor="middle">protège l'os</text>
+<text x="345" y="172" text-anchor="middle" fill="#475569"><tspan font-weight="bold">Spongieux</tspan> : 20 % du squelette, 80 % du remodelage (vertèbres). <tspan font-weight="bold">Cortical</tspan> : 80 % et 20 % (os longs)</text></svg></div>
+<div class="cap">On dose la destruction par les fragments de collagène (pyridinolines, CTX) et la construction par la phosphatase alcaline osseuse</div>
+
+<h2 class="sec"><span class="n">3</span>La boucle de régulation <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="262" viewBox="0 0 690 262" font-family="DejaVu Sans" font-size="10"><g text-anchor="middle">
+<rect x="250" y="4" width="190" height="32" rx="9" fill="#1e293b"/><text x="345" y="25" fill="#fff" font-weight="bold" font-size="11">Le calcium baisse</text>
+<rect x="230" y="62" width="230" height="46" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="345" y="81" font-weight="bold" fill="#b91c1c" font-size="11.5">Parathyroïdes : PTH ↑</text><text x="345" y="98">captée par le récepteur du calcium (CaSR)</text>
+<rect x="10" y="140" width="205" height="76" rx="10" fill="#fff7ed" stroke="#ea580c"/><text x="112" y="159" font-weight="bold" fill="#c2410c">OS</text><text x="112" y="176">résorption ↑ (via RANK-L)</text><text x="112" y="192">sort du Ca et du PO₄</text>
+<rect x="242" y="140" width="205" height="76" rx="10" fill="#eff6ff" stroke="#2563eb"/><text x="345" y="159" font-weight="bold" fill="#1d4ed8">REIN</text><text x="345" y="176">garde le Ca (distal)</text><text x="345" y="191"><tspan font-weight="bold">jette le PO₄</tspan> (proximal)</text><text x="345" y="207"><tspan font-weight="bold">fabrique la vitamine D active</tspan></text>
+<rect x="475" y="140" width="205" height="76" rx="10" fill="#f0fdf4" stroke="#16a34a"/><text x="577" y="159" font-weight="bold" fill="#15803d">INTESTIN</text><text x="577" y="176">vitamine D active :</text><text x="577" y="192">absorbe Ca et PO₄</text>
+<rect x="210" y="234" width="270" height="25" rx="9" fill="#16a34a"/><text x="345" y="251" fill="#fff" font-weight="bold">Calcium normal → la PTH s'arrête</text></g>
+<g stroke="#334155" stroke-width="1.8" fill="none"><path d="M345 38V58" marker-end="url(#ph)"/><path d="M260 110L150 136" marker-end="url(#ph)"/><path d="M345 110V136" marker-end="url(#ph)"/><path d="M449 180H471" marker-end="url(#ph)"/><path d="M112 218L206 244" marker-end="url(#ph)"/><path d="M577 218L484 244" marker-end="url(#ph)"/></g></svg></div>
+<table><tr><th></th><th>PTH</th><th>Vitamine D active</th><th>Calcitonine</th></tr>
+<tr><td><b>Origine</b></td><td>Parathyroïdes, <b>peptide</b></td><td>Peau (2/3) → <b>foie</b> → <b>rein</b></td><td>Cellules <b>C</b> de la thyroïde</td></tr>
+<tr><td><b>Stimulée par</b></td><td>Ca bas, PO₄ haut</td><td><b>PTH</b>, PO₄ bas, Ca bas</td><td>Ca haut</td></tr>
+<tr><td><b>Freinée par</b></td><td>Ca haut, <b>vitamine D</b></td><td>Elle-même, <b>FGF23</b></td><td>Ca bas</td></tr>
+<tr><td><b>Calcium</b></td><td class="r"><b>↑</b></td><td class="r"><b>↑</b></td><td>↓</td></tr>
+<tr><td><b>Phosphate</b></td><td class="g"><b>↓</b></td><td class="r"><b>↑</b></td><td>↓</td></tr></table>
+<div class="cap">Trajet de la vitamine D : 7-déhydrocholestérol + UVB → D₃ (cholécalciférol) → <b>25-OH-D</b> au foie (demi-vie 2 à 3 semaines, c'est elle qu'on dose) → <b>1,25-(OH)₂-D</b> ou calcitriol au rein (demi-vie 6 à 8 h)</div>
+
+<h2 class="sec"><span class="n">4</span>Les maladies en un tableau <span class="A">A</span></h2>
+<table><tr><th style="width:31%"></th><th>Ca</th><th>PO₄</th><th>PTH</th><th>À retenir</th></tr>
+<tr><td><b>Hyperparathyroïdie primaire</b></td><td class="r"><b>↑</b></td><td>↓</td><td class="r"><b>↑</b> ou « normale »</td><td>Adénome. Calculs, os fragile</td></tr>
+<tr><td><b>Hyperparathyroïdie secondaire (rein)</b></td><td>↓ ou normal</td><td class="r"><b>↑</b></td><td class="r"><b>↑↑</b></td><td>1α-hydroxylase perdue</td></tr>
+<tr><td><b>Cancer</b> (PTHrp, métastases)</td><td class="r"><b>↑↑</b></td><td>↓ ou normal</td><td class="g"><b>effondrée</b></td><td>Hypercalcémie rapide</td></tr>
+<tr><td><b>Carence en vitamine D</b></td><td>↓ ou normal</td><td>↓</td><td class="r">↑</td><td>Rachitisme, <b>ostéomalacie</b></td></tr>
+<tr><td><b>Hypoparathyroïdie</b></td><td>↓</td><td>↑</td><td class="g">basse</td><td>Après chirurgie du cou</td></tr>
+<tr><td><b>Ostéoporose</b></td><td><b>normal</b></td><td><b>normal</b></td><td><b>normale</b></td><td>Moins d'os, mais bien minéralisé</td></tr></table>
+<div class="grid2" style="margin-top:9px"><div class="box violet"><h3>Ostéoporose</h3>Les <b>œstrogènes</b> freinent l'ostéoclaste. À la <b>ménopause</b>, le frein disparaît.<br>Aussi : <b>corticoïdes</b>, âge, maigreur, tabac.<br>Diagnostic : <b>densitométrie</b>, T-score <b>≤ −2,5</b>.</div>
+<div class="box teal"><h3>Lyse tumorale</h3>Les cellules éclatent et libèrent du <b>phosphate</b>.<br>Il se colle au calcium : <b>PO₄ ↑, Ca ↓</b>, et les cristaux bouchent le rein.<br>PTHrp : hormone fabriquée par des tumeurs, elle imite la PTH.</div></div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>PTH « normale » avec calcium haut</b> : anormale. Elle devrait être effondrée.<br>
+<b>Réserves en vitamine D</b> : on dose la <b>25-OH</b>, pas la 1,25.<br>
+<b>Insuffisant rénal</b> : la vitamine D reste inactive, donner du calcitriol.<br>
+<b>Récepteur de la PTH</b> : sur l'ostéo<b>blaste</b>, jamais sur l'ostéoclaste.<br>
+<b>Calcitonine</b> : marqueur du cancer <b>médullaire</b> de la thyroïde.<br>
+<b>Ostéoporose avec un bilan anormal</b> : cherche une autre cause.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>ADN</b> acide désoxyribonucléique · <b>ATP</b> adénosine triphosphate · <b>CaSR</b> récepteur sensible au calcium · <b>CTX</b> fragment du collagène I · <b>ECG</b> électrocardiogramme · <b>FGF23</b> facteur de croissance des fibroblastes 23 · <b>PTH</b> parathormone · <b>PTHrp</b> peptide apparenté à la parathormone · <b>RANK-L</b> ligand qui active les ostéoclastes · <b>UVB</b> ultraviolets B</div>
+<div class="src">Source : cours 1 de physiologie, UE 4, D1 2025-2026 · complété par les notions classiques · Fiches D1 2026-2027</div>
+</main></body></html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cours · Imagerie non traumatique</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="ue4-imagerie.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#l4">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Imagerie ostéo-articulaire non traumatique</h1>
+<div class="sub">Lire une IRM · rachis · arthrose · infection · polyarthrite · spondyloarthrite · cristaux · algodystrophie · tumeurs</div></div>
+<div class="ref">UE 4<br>Sémiologie<br>radiologique 1</div></header>
+<div class="legend"><span class="A">A</span> à savoir absolument &nbsp; <span class="B">B</span> à comprendre &nbsp;·&nbsp; IRM = imagerie par résonance magnétique · LCR = liquide céphalorachidien &nbsp;·&nbsp; Items : 93, 94, 95, 129, 156, 196, 197, 198, 199, 307, 361</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><b>LCR blanc = T2.</b> Graisse sous la peau <b>noire</b> = <b>Fat Sat</b> (graisse effacée).</li>
+<li><b>Arthrose : POGO</b> = Pincement <b>localisé</b>, Ostéophytes, Géodes, Ostéosclérose.</li>
+<li><b>Inflammatoire</b> : pincement <b>diffus</b> et <b>érosions</b>.</li>
+<li><b>Polyarthrite</b> : poignets, MCP, IPP. <span class="r">Jamais les IPD.</span></li>
+<li><b>Spondyloarthrite</b> : sacro-iliite, mise au carré, <b>syndesmophytes</b>, colonne bambou.</li>
+<li><b>Infection</b> et <b>compression médullaire</b> → <span class="r">IRM d'emblée</span>. La radiographie a 3 à 4 semaines de retard.</li>
+<li><b>Lombalgie ou sciatique commune</b> : <b>pas d'imagerie</b>.</li>
+<li>Tumeur <b>bénigne</b> : bords <b>nets</b>, liseré blanc. <b>Maligne</b> : bords flous, corticale rompue, parties molles.</li></ul></div>
+<div class="cap">MCP = métacarpo-phalangienne · IPP, IPD = interphalangienne proximale, distale</div>
+
+<h2 class="sec"><span class="n">1</span>Reconnaître une séquence d'IRM <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="166" viewBox="0 0 690 166" font-family="DejaVu Sans" font-size="10"><defs><g id="v"><rect x="0" y="0" width="110" height="126" fill="#111827"/></g></defs>
+<g transform="translate(20,4)"><use href="#v"/><g fill="#9ca3af"><rect x="12" y="10" width="32" height="28"/><rect x="12" y="48" width="32" height="28"/><rect x="12" y="86" width="32" height="28"/></g><g fill="#6b7280"><rect x="12" y="39" width="32" height="8"/><rect x="12" y="77" width="32" height="8"/></g><rect x="50" y="4" width="20" height="118" fill="#1f2937"/><rect x="56" y="4" width="8" height="118" fill="#9ca3af"/><rect x="92" y="4" width="16" height="118" fill="#f9fafb"/></g>
+<g transform="translate(160,4)"><use href="#v"/><g fill="#9ca3af"><rect x="12" y="10" width="32" height="28"/><rect x="12" y="48" width="32" height="28"/><rect x="12" y="86" width="32" height="28"/></g><g fill="#e5e7eb"><rect x="12" y="39" width="32" height="8"/><rect x="12" y="77" width="32" height="8"/></g><rect x="50" y="4" width="20" height="118" fill="#fff"/><rect x="56" y="4" width="8" height="118" fill="#6b7280"/><rect x="92" y="4" width="16" height="118" fill="#f9fafb"/></g>
+<g transform="translate(300,4)"><use href="#v"/><g fill="#374151"><rect x="12" y="10" width="32" height="28"/><rect x="12" y="86" width="32" height="28"/></g><rect x="12" y="48" width="32" height="28" fill="#f3f4f6"/><g fill="#d1d5db"><rect x="12" y="39" width="32" height="8"/><rect x="12" y="77" width="32" height="8"/></g><rect x="50" y="4" width="20" height="118" fill="#fff"/><rect x="56" y="4" width="8" height="118" fill="#6b7280"/><rect x="92" y="4" width="16" height="118" fill="#1f2937"/><path d="M8 62h-14" stroke="#dc2626" stroke-width="2.5"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="75" y="146">T1</text><text x="215" y="146">T2</text><text x="355" y="146">T2 Fat Sat (STIR)</text></g><g text-anchor="middle" fill="#475569"><text x="75" y="161">LCR noir, graisse blanche</text><text x="215" y="161">tout est blanc</text><text x="355" y="161">LCR blanc, graisse noire</text></g>
+<rect x="446" y="6" width="238" height="150" rx="12" fill="#eff6ff" stroke="#2563eb"/><text x="458" y="26" font-weight="bold" fill="#1d4ed8">À quoi ça sert ?</text><text x="458" y="46"><tspan font-weight="bold">T1</tspan> : l'anatomie</text><text x="458" y="64"><tspan font-weight="bold">T2</tspan> : l'eau, les nerfs dans le LCR</text><text x="458" y="82"><tspan font-weight="bold">Fat Sat</tspan> : l'<tspan font-weight="bold">œdème</tspan> de l'os saute</text><text x="458" y="96">aux yeux (vertèbre du milieu)</text><text x="458" y="116"><tspan font-weight="bold">T1 injecté</tspan> : abcès, tumeur.</text><text x="458" y="130">Le LCR reste noir</text><text x="458" y="148">Os cortical : toujours <tspan font-weight="bold">noir</tspan></text></svg></div>
+
+<h2 class="sec"><span class="n">2</span>Le rachis <span class="A">A</span></h2>
+<table><tr><th style="width:23%">Situation</th><th>Imagerie</th><th>À savoir</th></tr>
+<tr><td><b>Lombalgie commune</b></td><td><b>Aucune</b></td><td>Face et profil si signe d'alarme ou si ça dure</td></tr>
+<tr><td><b>Dorsalgie</b></td><td><b>Radiographies d'emblée</b></td><td>Rare, donc suspecte. Penser cœur, aorte, plèvre</td></tr>
+<tr><td><b>Cervicalgie</b></td><td>Face, profil, <b>¾</b> (foramens), <b>C1-C2 bouche ouverte</b></td><td>La bouche ouverte dégage l'<b>odontoïde</b></td></tr>
+<tr><td><b>Sciatique commune</b></td><td><b>Aucune</b></td><td>L5 ou S1, effort, sujet jeune</td></tr>
+<tr><td class="r"><b>Sciatique grave</b></td><td class="r"><b>IRM en urgence</b></td><td>Hyperalgique, déficit ≤ 3, queue de cheval. Scanner si IRM impossible</td></tr>
+<tr><td class="r"><b>Compression médullaire, queue de cheval</b></td><td class="r"><b>IRM</b></td><td>Tumeur, infection, hernie, hématome</td></tr>
+<tr><td><b>Tassement</b></td><td>Radiographie, <b>IRM</b> si doute</td><td>Ostéoporose, métastase, myélome</td></tr></table>
+<div class="grid2" style="margin-top:9px"><div class="box red"><h3>Spondylodiscite : disque + 2 vertèbres</h3>Fièvre dans <b>un cas sur deux</b> seulement.<br>IRM : disque <b>pincé</b> et brillant en T2, <b>œdème</b> des plateaux, <b>abcès</b> (psoas), <b>épidurite</b>.<br><br>Vertèbre seule = spondylite. Disque seul = discite.</div>
+<div class="box orange"><h3>Hernie discale en IRM</h3>Disque usé : il devient <b>noir</b> en T2.<br>Il refoule le <b>ligament longitudinal postérieur</b>.<br>Hernie <b>paramédiane L5-S1</b> → racine <b>S1</b>.<br>Le côté et la racine doivent <b>coller à la clinique</b> : une hernie visible n'est pas forcément coupable.</div></div>
+
+<h2 class="sec"><span class="n">3</span>Arthrose ou inflammation ? <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="196" viewBox="0 0 690 196" font-family="DejaVu Sans" font-size="10">
+<g fill="#f1f5f9" stroke="#475569" stroke-width="1.5"><path d="M40 10h110v50q14 6 10 20q-60 12-132 0q-2-14 12-20z"/><path d="M28 92q66 12 132-8q4 16-12 22v62h-108v-62q-12-4-12-14z"/></g><path d="M100 80q40-2 60-4" stroke="#0f172a" stroke-width="6"/><path d="M100 92q40-2 60-8" stroke="#0f172a" stroke-width="6"/><path d="M158 62l20 12-16 8z" fill="#f59e0b"/><path d="M160 100l18-8-14-8z" fill="#f59e0b"/><circle cx="126" cy="112" r="8" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+<text x="96" y="190" text-anchor="middle" font-weight="bold" fill="#1d4ed8">ARTHROSE</text>
+<g><text x="188" y="34"><tspan font-weight="bold">P</tspan>incement d'un seul côté</text><text x="188" y="70"><tspan font-weight="bold" fill="#b45309">O</tspan>stéophytes (bec d'os)</text><text x="188" y="106"><tspan font-weight="bold" fill="#6d28d9">G</tspan>éode : trou <tspan font-weight="bold">dans</tspan> l'os</text><text x="188" y="142"><tspan font-weight="bold">O</tspan>stéosclérose : os plus blanc</text></g>
+<path d="M348 6V190" stroke="#cbd5e1"/>
+<g fill="#f1f5f9" stroke="#475569" stroke-width="1.5"><path d="M380 10h110v48q14 6 12 18l-12 8q-52 8-108 0l-14-8q-2-12 12-18z"/><path d="M382 90q54 6 108 0l12 6q0 12-12 14v58h-108v-58q-14-4-14-14z"/></g><g fill="#fff" stroke="#dc2626" stroke-width="2"><path d="M368 70a11 11 0 0 1 14 14z"/><path d="M502 70a11 11 0 0 0-14 14z"/><path d="M368 100a11 11 0 0 0 14-10z"/></g><text x="436" y="190" text-anchor="middle" font-weight="bold" fill="#b91c1c">INFLAMMATOIRE</text>
+<g><text x="520" y="34" font-weight="bold">Pincement partout</text><text x="520" y="70" font-weight="bold" fill="#b91c1c">Érosion</text><text x="520" y="84">trou au <tspan font-weight="bold">bord</tspan>, dont le centre</text><text x="520" y="98">est <tspan font-weight="bold">hors</tspan> de l'os</text><text x="520" y="126" font-weight="bold">Pas d'ostéophyte</text><text x="520" y="146">Os voisin plus clair</text></g></svg></div>
+<table><tr><th style="width:20%">Arthrose de…</th><th>Clichés</th></tr>
+<tr><td><b>Hanche</b></td><td>Bassin de face <b>debout</b> (rotation interne 20°) + <b>faux profil de Lequesne</b></td></tr>
+<tr><td><b>Genou</b></td><td>Face et profil <b>en charge</b>, <b>schuss</b> (genou plié 30°, voit l'arrière), <b>défilé fémoro-patellaire</b></td></tr>
+<tr><td><b>Épaule</b></td><td>Face en 3 rotations + <b>profil de Lamy</b>. <b>Centrée</b> : coiffe intacte. <b>Excentrée</b> : coiffe rompue</td></tr></table>
+
+<h2 class="sec"><span class="n">4</span>Les grands rhumatismes <span class="A">A</span></h2>
+<div class="grid2"><div class="box violet"><h3>Polyarthrite rhumatoïde</h3><b>Bilatérale, symétrique</b>, plus de 6 semaines.<br>Poignets, MCP, <b>IPP</b>, avant-pieds.<br><b>Radiographies</b> mains, poignets, <b>pieds</b> : érosions, pincement diffus, <b>carpite</b> (os fusionnés).<br><b>Échographie</b> : synovite avant les signes radio.<br>Tard : coup de vent, boutonnière, col de cygne.</div>
+<div class="box teal"><h3>Spondyloarthrite</h3>Maladie de l'<b>enthèse</b> (attache des tendons et ligaments).<br>Douleur de <b>fesse à bascule</b>, talon, grosses articulations des jambes, uvéite, psoriasis, intestin. <b>HLA-B27</b>.<br><b>IRM des sacro-iliaques</b> : œdème, le signe précoce.<br>Puis érosions, <b>mise au carré</b>, <b>syndesmophytes</b>, ankylose, colonne <b>bambou</b>.</div></div>
+<div class="box grey nb"><b>Syndesmophyte</b> : pont <b>vertical</b> fin entre deux vertèbres (inflammation). <b>Ostéophyte</b> : bec <b>horizontal</b> (arthrose).<br><b>Œdème</b> = poussée active. <b>Graisse</b> (blanche en T1) = cicatrice.</div>
+<table><tr><th style="width:21%">Cristaux</th><th>Terrain</th><th>Radiographie</th></tr>
+<tr><td><b>Goutte</b><br>urate</td><td>Homme, syndrome métabolique, <b>gros orteil</b></td><td>Normale au début. Puis <b>tophus</b> et grosses érosions à bords nets</td></tr>
+<tr><td><b>Chondrocalcinose</b><br>pyrophosphate</td><td>Femme <b>après 60 ans</b>, genou, poignet</td><td><b>Liseré calcique</b> : <b>ménisques</b>, ligament triangulaire du carpe, <b>symphyse pubienne</b></td></tr>
+<tr><td><b>Apatite</b></td><td>Vers 40 ans, <b>épaule hyperalgique</b></td><td>Calcification du <b>tendon</b>, souvent supra-épineux</td></tr></table>
+
+<h2 class="sec"><span class="n">5</span>Algodystrophie et tumeurs <span class="A">A</span></h2>
+<div class="grid2"><div class="box orange"><h3>Syndrome douloureux régional complexe</h3>Après un traumatisme, une chirurgie. <b>Chaud</b>, puis <b>froid</b>.<br>Radiographie : déminéralisation <b>mouchetée</b>, en retard. <b>Interligne normal</b>.<br><b>IRM</b> : œdème de <b>plusieurs os</b> voisins.<br>Scintigraphie : très sensible, peu spécifique.</div>
+<div class="box red"><h3>Tumeur osseuse sur radiographie</h3><b>Bénigne</b> : bords nets, <b>liseré dense</b>, corticale intacte. Exemples : <b>enchondrome</b> (doigt), <b>fibrome non ossifiant</b> (enfant).<br><b>Maligne</b> : bords flous, corticale <b>rompue</b>, réaction du périoste, <b>masse</b> des parties molles. Exemple : <b>ostéosarcome</b>.<br><b>-sarcome</b> = malin. Attention : plasmocytome, lymphome et chordome aussi.</div></div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>IPD atteintes</b> : arthrose ou psoriasis, pas polyarthrite.<br>
+<b>Genou radiographié couché</b> : le pincement disparaît. Toujours <b>debout</b>.<br>
+<b>Radiographie normale</b> : n'élimine ni infection, ni polyarthrite débutante, ni ostéonécrose.<br>
+<b>Fracture pour un choc minime</b> : regarde l'os autour.<br>
+<b>Moelle</b> : elle finit en L1-L2, pas en L5.<br>
+<b>Ostéophyte</b> : ne dit pas où le cartilage est usé, le pincement oui.<br>
+<b>Capsulite</b> : épaule bloquée, radiographie normale.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>HLA-B27</b> antigène des leucocytes humains B27 · <b>IPD / IPP</b> interphalangienne distale / proximale · <b>IRM</b> imagerie par résonance magnétique · <b>LCR</b> liquide céphalorachidien · <b>MCP</b> métacarpo-phalangienne · <b>STIR</b> séquence qui efface le signal de la graisse</div>
+<div class="src">Source : cours 1 de sémiologie radiologique, UE 4, D1 2025-2026 · complété par les notions classiques · Fiches D1 2026-2027</div>
+</main></body></html>

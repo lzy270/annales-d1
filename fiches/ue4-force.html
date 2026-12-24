@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cours · La force musculaire</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="ue4-force.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#l6">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>La force musculaire</h1>
+<div class="sub">Travail, puissance, rendement · moment et leviers · types de contraction · force-longueur · force-vitesse · recrutement · âge · mesure</div></div>
+<div class="ref">UE 4<br>Physiologie<br>cours 2</div></header>
+<div class="legend"><span class="A">A</span> à savoir absolument &nbsp; <span class="B">B</span> à comprendre &nbsp;·&nbsp; F = force · d = bras de levier · W = travail &nbsp;·&nbsp; Lien : 128 (sarcopénie, vieillissement)</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><b>Travail</b> = force × déplacement × cos(angle), en <b>joules</b>. <b>Puissance</b> = travail / temps, en <b>watts</b>.</li>
+<li><b>Rendement</b> du muscle ≈ <b>25 %</b>. Le reste part en <b>chaleur</b> (75 %).</li>
+<li><b>Moment</b> = force × <b>bras de levier</b> (distance <b>perpendiculaire</b> au pivot).</li>
+<li>Presque tous nos muscles sont des leviers du <b>3<sup>e</sup> genre</b> : force <b>supérieure</b> à la résistance.</li>
+<li><b>Isométrique</b> : longueur fixe. <b>Concentrique</b> : raccourcit, moteur. <b>Excentrique</b> : s'allonge, <b>freine</b>.</li>
+<li>Force : <b>excentrique &gt; isométrique &gt; concentrique</b>. L'excentrique abîme et donne les <b>courbatures</b>.</li>
+<li>Longueur idéale du sarcomère ≈ <b>2 µm</b> : le plus de ponts actine-myosine.</li>
+<li>Plus on va <b>vite</b>, moins on a de <b>force</b>.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Travail, puissance, rendement <span class="A">A</span></h2>
+<div class="grid2"><div class="box blue"><h3>Travail : W = F × D × cos α</h3>α de 0 à 90° : positif, <b>moteur</b><br>α = 90° : <b>nul</b><br>α de 90 à 180° : négatif, <b>frein</b><br><br>1 joule = 1 newton × 1 mètre<br><b>1 calorie ≈ 4,18 joules</b><br>La « Calorie » des aliments = <b>1 kilocalorie</b></div>
+<div class="box orange"><h3>Rendement</h3><b>Brut</b> = travail / énergie <b>totale</b> dépensée<br><b>Net</b> = travail / <b>supplément</b> d'énergie dû à l'effort<br>Le net est donc <b>plus grand</b> que le brut.<br><br>Environ <b>25 %</b>, au mieux 35 % à la bonne vitesse.<br><b>Isométrique : 0</b>. Pas de mouvement, pas de travail, tout en chaleur.</div></div>
+
+<h2 class="sec"><span class="n">2</span>Les trois leviers <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="176" viewBox="0 0 690 176" font-family="DejaVu Sans" font-size="10"><defs><marker id="fb" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1d4ed8"/></marker><marker id="fr" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#dc2626"/></marker></defs>
+<g><rect x="5" y="4" width="220" height="168" rx="12" fill="#f8fafc" stroke="#94a3b8"/><text x="115" y="23" text-anchor="middle" font-weight="bold" font-size="11">1er genre : inter-appui</text><path d="M30 82H200" stroke="#475569" stroke-width="6"/><path d="M115 86l-12 20h24z" fill="#475569"/><path d="M40 42V74" stroke="#1d4ed8" stroke-width="3" marker-end="url(#fb)"/><path d="M190 42V74" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/><g text-anchor="middle"><text x="115" y="126" font-weight="bold">F – APPUI – R</text><text x="115" y="143">Pied-de-biche. <tspan font-weight="bold">Triceps</tspan>, nuque</text><text x="115" y="160">selon les distances</text></g></g>
+<g transform="translate(230,0)"><rect x="5" y="4" width="220" height="168" rx="12" fill="#f0fdf4" stroke="#16a34a"/><text x="115" y="23" text-anchor="middle" font-weight="bold" font-size="11">2e genre : inter-résistant</text><path d="M30 82H200" stroke="#475569" stroke-width="6"/><path d="M36 86l-12 20h24z" fill="#475569"/><path d="M115 42V74" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/><path d="M192 80V46" stroke="#1d4ed8" stroke-width="3" marker-end="url(#fb)"/><g text-anchor="middle"><text x="115" y="126" font-weight="bold">APPUI – R – F</text><text x="115" y="143">Décapsuleur. <tspan font-weight="bold">Pointe des pieds</tspan></text><text x="115" y="160" fill="#15803d" font-weight="bold">Économe : F &lt; R</text></g></g>
+<g transform="translate(460,0)"><rect x="5" y="4" width="220" height="168" rx="12" fill="#fef2f2" stroke="#dc2626"/><text x="115" y="23" text-anchor="middle" font-weight="bold" font-size="11">3e genre : inter-puissant</text><path d="M30 82H200" stroke="#475569" stroke-width="6"/><path d="M36 86l-12 20h24z" fill="#475569"/><path d="M76 80V34" stroke="#1d4ed8" stroke-width="4" marker-end="url(#fb)"/><path d="M190 46V74" stroke="#dc2626" stroke-width="3" marker-end="url(#fr)"/><g text-anchor="middle"><text x="115" y="126" font-weight="bold">APPUI – F – R</text><text x="115" y="143"><tspan font-weight="bold">Biceps</tspan>, grand pectoral</text><text x="115" y="160" fill="#b91c1c" font-weight="bold">Coûteux : F &gt; R, mais rapide</text></g></g></svg>
+<div class="cap">Bleu : force du muscle. Rouge : résistance. Mémo : la lettre du milieu, A, R, F, donne le genre 1, 2, 3</div></div>
+<div class="box violet nb"><b>Le bras de levier change avec l'angle</b> : il est maximal vers <b>90°</b> de flexion du coude. Bras presque tendu, le même sac paraît plus lourd.<br><b>Conflit sous-acromial</b> (nageur, laveur de vitres) : l'épaule est un appui <b>mobile</b>. Si la coiffe ne centre plus la tête, elle cogne l'acromion.</div>
+
+<h2 class="sec"><span class="n">3</span>Les contractions <span class="A">A</span></h2>
+<table><tr><th style="width:21%"></th><th>Longueur</th><th>Exemple</th><th>À savoir</th></tr>
+<tr><td><b>Isométrique</b></td><td>Fixe</td><td>Tenir un plateau, gainage</td><td>Travail nul</td></tr>
+<tr><td><b>Concentrique</b></td><td>Raccourcit</td><td>Monter l'escalier (quadriceps)</td><td>Travail moteur</td></tr>
+<tr><td><b>Excentrique</b></td><td>S'allonge</td><td><b>Descendre</b>, reposer une charge</td><td class="r"><b>Force maximale</b>, lésions, courbatures</td></tr>
+<tr><td><b>Isocinétique</b></td><td>Varie à <b>vitesse constante</b></td><td>Machine</td><td>Sert à mesurer</td></tr></table>
+<div class="cap">Course <b>externe</b> : du plus long au milieu. Course <b>interne</b> : du milieu au plus court. L'<b>antagoniste</b> se contracte toujours un peu : il contrôle le geste (co-activation)</div>
+
+<h2 class="sec"><span class="n">4</span>De quoi dépend la force ? <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="206" viewBox="0 0 690 206" font-family="DejaVu Sans" font-size="10">
+<g><path d="M34 12V160H224" fill="none" stroke="#475569" stroke-width="1.5"/><path d="M50 158C80 150 88 60 122 52C156 60 166 140 196 158" fill="none" stroke="#dc2626" stroke-width="2.5"/><path d="M116 158C160 156 190 120 214 48" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M50 158C80 150 88 60 122 51C144 54 152 92 172 98C192 96 204 60 212 40" fill="none" stroke="#0f172a" stroke-width="2" stroke-dasharray="5 3"/><path d="M122 52V160" stroke="#94a3b8" stroke-dasharray="3 3"/><g text-anchor="middle"><text x="122" y="174" font-weight="bold">≈ 2 µm</text><text x="126" y="192" font-weight="bold">Force-longueur</text></g><text x="42" y="24" fill="#dc2626" font-weight="bold">active : ponts</text><text x="42" y="38" fill="#2563eb" font-weight="bold">passive : tissu élastique</text></g>
+<g transform="translate(236,0)"><path d="M34 12V160H224" fill="none" stroke="#475569" stroke-width="1.5"/><path d="M34 34C50 110 90 148 214 158" fill="none" stroke="#dc2626" stroke-width="2.5"/><path d="M34 44C42 130 60 152 112 159" fill="none" stroke="#2563eb" stroke-width="2.5"/><g text-anchor="middle"><text x="126" y="174">vitesse</text><text x="126" y="192" font-weight="bold">Force-vitesse</text></g><text x="66" y="42">Vitesse 0 = isométrique :</text><text x="66" y="56">force maximale</text><text x="112" y="124" fill="#dc2626" font-weight="bold">fibres rapides</text><text x="60" y="112" fill="#2563eb" font-weight="bold">lentes</text></g>
+<g transform="translate(466,0)"><path d="M34 12V160H224" fill="none" stroke="#475569" stroke-width="1.5"/><path d="M34 160C70 40 110 26 132 40C168 60 196 130 212 158" fill="none" stroke="#dc2626" stroke-width="2.5"/><path d="M34 160C52 118 70 116 82 122C98 132 108 150 114 159" fill="none" stroke="#2563eb" stroke-width="2.5"/><path d="M122 34V160" stroke="#94a3b8" stroke-dasharray="3 3"/><g text-anchor="middle"><text x="124" y="174" font-weight="bold">vitesse optimale</text><text x="126" y="192" font-weight="bold">Puissance-vitesse</text></g></g></svg></div>
+<div class="grid2"><div class="box teal"><h3>Dans le muscle</h3><b>Bras de levier</b><br><b>Étirement</b> : trop court ou trop long, moins de ponts<br><b>Surface de section</b> : sarcomères <b>en parallèle</b><br><b>Fibres rapides (II)</b> : force, vitesse, puissance<br><b>Fibres lentes (I)</b> : endurance<br><b>Chaleur</b> : plus de <b>vitesse</b>, donc de puissance. La force, elle, ne change pas</div>
+<div class="box green"><h3>Dans la commande nerveuse</h3><b>Recrutement spatial</b> : <b>plus d'unités</b> motrices<br><b>Recrutement temporel</b> : on stimule <b>plus vite</b>. Secousses qui s'ajoutent, puis <b>tétanos fusionné</b> = force maximale de la fibre<br>Une fibre rapide a besoin d'une fréquence plus haute.<br><br><b>Entraînement</b> : d'abord les <b>nerfs</b> (quelques semaines), ensuite le volume</div></div>
+
+<h2 class="sec"><span class="n">5</span>Vieillir et mesurer <span class="A">A</span> <span class="B">B</span></h2>
+<div class="grid2"><div class="box orange"><h3>L'âge</h3>Fibres plus <b>fines</b> et moins <b>nombreuses</b>, surtout les <b>rapides (II)</b>.<br>Moins de <b>motoneurones</b>, de cellules satellites, d'<b>hormones</b> (testostérone), plus de catabolisme.<br>→ <b>Sarcopénie</b>, chutes.<br>Remède : <b>activité physique</b> et protéines.<br>Femmes : même courbe, moins de masse donc moins de force.</div>
+<div class="box blue"><h3>Mesurer</h3><b>1RM</b> : charge soulevée <b>une seule fois</b>.<br><b>Force maximale volontaire</b> : plateau de la courbe. Toujours <b>inférieure</b> à la vraie force maximale (obtenue par stimulation électrique).<br><b>Force explosive</b> : la <b>pente</b>.<br><b>Isocinétique</b> : vitesse imposée (30 à 240°/s). Compare <b>droite et gauche</b>, <b>ischio-jambiers et quadriceps</b> : déséquilibre = blessure.<br>Au lit du malade : cotation de <b>0 à 5</b>.</div></div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>Tenir une charge immobile</b> : fatigue, mais travail <b>nul</b>.<br>
+<b>Joule</b> = énergie, <b>watt</b> = puissance, <b>newton × mètre</b> = aussi le moment.<br>
+<b>Bras de levier</b> : distance à 90° de la force, pas la longueur de l'os.<br>
+<b>Force totale</b> = active + passive.<br>
+<b>Trop étiré</b> : la force active chute, la passive monte.<br>
+<b>Puissance maximale</b> : à vitesse <b>intermédiaire</b>.<br>
+<b>Excentrique trop rapide</b> : claquage.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>1RM</b> une répétition maximale · <b>F</b> force · <b>R</b> résistance · <b>W</b> travail</div>
+<div class="src">Source : cours 2 de physiologie, UE 4, D1 2025-2026 · complété par les notions classiques · Fiches D1 2026-2027</div>
+</main></body></html>

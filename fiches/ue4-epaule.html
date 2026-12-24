@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cours · L'épaule</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="ue4-epaule.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#l2">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Sémiologie de l'épaule</h1>
+<div class="sub">Anatomie utile · interrogatoire · actif et passif · tests de la coiffe des rotateurs · épaule instable · examens</div></div>
+<div class="ref">UE 4<br>Sémiologie<br>orthopédique</div></header>
+<div class="legend"><span class="A">A</span> à savoir absolument &nbsp; <span class="B">B</span> à comprendre &nbsp;·&nbsp; RE1 = rotation externe coude au corps · RE2 = rotation externe bras à 90° &nbsp;·&nbsp; Items liés : 361, 129</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><b>Passif ET actif limités</b> → l'<b>articulation</b> : capsulite, arthrose, épanchement.</li>
+<li><b>Actif limité, passif normal</b> → un <b>tendon</b> (rupture de coiffe) ou un <b>nerf</b>.</li>
+<li><b>Coiffe des rotateurs</b> : <b>supra-épineux, infra-épineux, petit rond, sous-scapulaire</b>.</li>
+<li><b>Supra-épineux</b> : <b>Jobe</b>. Le plus souvent rompu.</li>
+<li><b>Rotation externe</b> : <b>infra-épineux et petit rond</b>, eux seuls.</li>
+<li><b>Sous-scapulaire</b> : rotation <b>interne</b>. <b>Lift-off</b> et <b>belly-press</b>.</li>
+<li><b>Force ≤ 3 sur 5</b> → évoque une rupture <b>transfixiante</b> (complète).</li>
+<li>Imagerie : <b>radiographie + échographie</b> d'abord.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Anatomie utile <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="244" viewBox="0 0 690 244" font-family="DejaVu Sans" font-size="10">
+<path d="M150 46q60-26 142-10" stroke="#a16207" stroke-width="13" fill="none" stroke-linecap="round"/><text x="150" y="30" fill="#92400e">clavicule</text>
+<path d="M296 26q44-2 62 28l-14 12q-22-24-50-22z" fill="#fde68a" stroke="#a16207"/><text x="368" y="44" fill="#92400e" font-weight="bold">acromion</text>
+<path d="M286 74q-14 34 0 74l-18 60q-44-30-62-92q28-46 80-42z" fill="#fef3c7" stroke="#a16207"/><text x="226" y="126" fill="#92400e">scapula</text><path d="M286 76q-12 34 0 70" stroke="#0891b2" stroke-width="5" fill="none"/><text x="222" y="224" fill="#0e7490">glène (bleu)</text>
+<circle cx="326" cy="112" r="35" fill="#fff7ed" stroke="#a16207" stroke-width="1.5"/><path d="M340 144l12 92M306 140l10 96" stroke="#a16207" stroke-width="1.5"/><path d="M306 140l10 96h36l-12-92z" fill="#fff7ed"/><path d="M350 86q14 10 10 30" stroke="#a16207" stroke-width="7" fill="none"/>
+<path d="M210 70Q290 60 352 88" stroke="#dc2626" stroke-width="9" fill="none" stroke-linecap="round" opacity=".85"/>
+<path d="M362 74L432 86" stroke="#dc2626"/><text x="438" y="90" font-weight="bold" fill="#b91c1c">Supra-épineux → trochiter, en haut</text><text x="438" y="104">élève et recentre la tête</text>
+<path d="M364 104L432 130" stroke="#2563eb"/><text x="438" y="134" font-weight="bold" fill="#1d4ed8">Infra-épineux, petit rond → arrière</text><text x="438" y="148">rotation <tspan font-weight="bold">externe</tspan></text>
+<path d="M326 122L432 174" stroke="#16a34a"/><text x="438" y="178" font-weight="bold" fill="#15803d">Sous-scapulaire → trochin, en avant</text><text x="438" y="192">rotation <tspan font-weight="bold">interne</tspan></text>
+<path d="M334 136L432 218" stroke="#7c3aed"/><text x="438" y="222" font-weight="bold" fill="#6d28d9">Long biceps → haut de la glène</text><text x="438" y="236">passe entre trochiter et trochin</text>
+<text x="20" y="150" font-weight="bold">Élévation :</text><text x="20" y="166">2/3 gléno-humérale</text><text x="20" y="182">1/3 scapulo-thoracique</text></svg>
+<div class="cap">Trois vraies articulations : gléno-humérale, acromio-claviculaire, sterno-claviculaire. Deux espaces de glissement : sous-acromial et scapulo-thoracique</div></div>
+<div class="box grey nb">Le ronéo range le <b>biceps</b> dans la coiffe. Au sens strict, la coiffe compte <b>4 muscles</b>. Le long biceps est son voisin et souffre avec elle.</div>
+
+<h2 class="sec"><span class="n">2</span>Interroger, regarder, palper <span class="A">A</span></h2>
+<div class="grid2"><div class="box blue"><h3>Comment ça a commencé ?</h3><b>Choc brutal</b> → fracture, luxation, rupture traumatique<br><b>Brutal sans choc</b> → <b>calcification</b> qui se résorbe, arthrite<br><b>Progressif</b> → usure : coiffe, arthrose<br><b>Irradiation sous le coude</b>, décharges → <b>névralgie cervico-brachiale</b><br><br>Aigu &lt; 3 mois, chronique &gt; 3 mois.<br>Côté dominant, métier, sport, traitements essayés.</div>
+<div class="box orange"><h3>Regarder et toucher</h3><b>Fosses creuses</b> au-dessus ou au-dessous de l'épine → rupture ancienne, atteinte du nerf<br><b>Boule du biceps</b> (signe de <b>Popeye</b>) → rupture du <b>long biceps</b><br><b>Gonflement</b> → arthrite, bursite<br>Douleur sur l'<b>acromio-claviculaire</b> → arthrose<br>Douleur au bord antérieur du <b>supra-épineux</b> → là où débutent les ruptures</div></div>
+
+<h2 class="sec"><span class="n">3</span>Mobiliser : l'arbre à retenir <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="166" viewBox="0 0 690 166" font-family="DejaVu Sans" font-size="10.2"><defs><marker id="ep" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#334155"/></marker></defs>
+<g text-anchor="middle"><rect x="245" y="4" width="200" height="34" rx="9" fill="#1e293b"/><text x="345" y="26" fill="#fff" font-weight="bold">Le bras ne monte plus</text>
+<rect x="20" y="66" width="300" height="94" rx="10" fill="#fff7ed" stroke="#ea580c"/><text x="170" y="86" font-weight="bold" fill="#c2410c">Passif limité aussi : ARTICULATION</text><text x="170" y="106"><tspan font-weight="bold">Capsulite rétractile</tspan> (rotation externe bloquée)</text><text x="170" y="124"><tspan font-weight="bold">Omarthrose</tspan></text><text x="170" y="142"><tspan font-weight="bold">Épanchement</tspan>, arthrite septique</text>
+<rect x="370" y="66" width="300" height="94" rx="10" fill="#eff6ff" stroke="#2563eb"/><text x="520" y="86" font-weight="bold" fill="#1d4ed8">Passif normal : TENDON ou NERF</text><text x="520" y="106"><tspan font-weight="bold">Rupture transfixiante</tspan> de la coiffe</text><text x="520" y="124">« épaule pseudo-paralytique »</text><text x="520" y="142">Paralysie : nerf axillaire, racine C5</text></g><g stroke="#334155" stroke-width="1.8" marker-end="url(#ep)"><path d="M290 40L200 62"/><path d="M400 40L490 62"/></g></svg></div>
+<div class="box teal nb"><b>On mesure</b> : <b>élévation</b> dans le plan de la scapula (30° en avant) · <b>RE1</b> coude au corps · <b>RE2</b> bras à 90° · <b>rotation interne</b> : la <b>vertèbre</b> atteinte par le pouce dans le dos. Toujours <b>comparer</b> les deux côtés.</div>
+
+<h2 class="sec"><span class="n">4</span>Les tests tendineux <span class="A">A</span></h2>
+<table><tr><th style="width:21%">Muscle</th><th>Test</th><th>Comment</th><th>Positif si</th></tr>
+<tr><td><b>Supra-épineux</b></td><td><b>Jobe</b></td><td>Bras à 90°, 30° en avant, <b>pouces vers le bas</b>, on appuie</td><td>Douleur, ou <b>lâchage</b></td></tr>
+<tr><td rowspan="2"><b>Infra-épineux</b></td><td><b>Patte</b></td><td>Force en rotation externe, bras à 90°</td><td>Faiblesse</td></tr>
+<tr><td><b>Dropping sign, portillon</b></td><td>Coude au corps, main mise en dehors, on lâche</td><td>La main <b>revient au ventre</b></td></tr>
+<tr><td><b>Petit rond</b></td><td><b>Clairon</b></td><td>Porter la main à la bouche</td><td>Il <b>lève le coude</b></td></tr>
+<tr><td rowspan="2"><b>Sous-scapulaire</b></td><td><b>Lift-off</b> (Gerber)</td><td>Main dans le dos, la décoller</td><td>Impossible</td></tr>
+<tr><td><b>Belly-press</b></td><td>Appuyer sur son ventre</td><td>Le coude <b>recule</b>, le poignet plie</td></tr>
+<tr><td rowspan="2"><b>Long biceps</b></td><td><b>Palm-up</b></td><td>Bras tendu, <b>paume vers le haut</b>, monter contre résistance</td><td>Douleur <b>en avant</b></td></tr>
+<tr><td><b>Yergason</b></td><td>Supination contrariée, coude plié</td><td>Douleur en avant</td></tr>
+<tr><td><b>Conflit sous-acromial</b></td><td><b>Neer, Hawkins, Yocum</b></td><td>On coince la coiffe sous l'acromion</td><td>Douleur. Peu spécifique</td></tr>
+<tr><td><b>Acromio-claviculaire</b></td><td><b>Cross-arm</b></td><td>Bras à 90°, ramené vers l'autre épaule</td><td>Douleur en haut</td></tr></table>
+<div class="cap">Douleur seule = tendinopathie. Perte de force = rupture</div>
+
+<h2 class="sec"><span class="n">5</span>Épaule instable et examens <span class="B">B</span></h2>
+<div class="grid2"><div class="box violet"><h3>Instabilité</h3>Sujet <b>jeune, sportif</b>, déjà luxé.<br><b>Signe du sillon</b> : tirer le bras vers le bas creuse sous l'acromion.<br><b>Tiroirs</b> antérieur et postérieur.<br><b>Gagey</b> : ligament gléno-huméral inférieur.<br><b>Appréhension</b> en armé du bras.<br><br><b>Luxation antéro-interne</b>, la plus fréquente : signe de l'<b>épaulette</b>, bras en dehors. Tester le <b>nerf axillaire</b> (moignon de l'épaule) <b>avant</b> de réduire.</div>
+<div class="box green"><h3>Quel examen ?</h3>① <b>Radiographie</b> : fracture, arthrose, <b>calcification</b>, tête qui remonte<br>① <b>Échographie</b> : tendons, bourse, épanchement<br>② <b>IRM</b> (imagerie par résonance magnétique) : tendons <b>et muscles</b><br>② <b>Arthro-IRM</b> ou <b>arthroscanner</b> : produit dans l'articulation. Petites ruptures, <b>bourrelet</b>, instabilité.<br><br><b>Omarthrose centrée</b> : coiffe intacte. <b>Excentrée</b> : coiffe rompue.</div></div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>Popeye au bras</b> : rupture du <b>long</b> biceps, à l'épaule. Au coude, c'est le Popeye <b>inversé</b>.<br>
+<b>Subluxation</b> : le contact persiste en partie. <b>Luxation</b> : plus aucun contact.<br>
+<b>Capsulite</b> : radiographie <b>normale</b>. Penser au diabète.<br>
+<b>Épaule chaude et fièvre</b> : ponction avant toute infiltration.<br>
+<b>Douleur d'épaule sans signe local</b> : cou, vésicule, cœur, sommet du poumon.<br>
+<b>Lift-off</b> : teste la rotation interne, pas l'externe.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>IRM</b> imagerie par résonance magnétique · <b>RE1</b> rotation externe coude au corps · <b>RE2</b> rotation externe bras à 90° d'abduction</div>
+<div class="src">Source : cours de sémiologie de l'épaule, UE 4, D1 2025-2026 · complété par les notions classiques (luxation, capsulite) · Fiches D1 2026-2027</div>
+</main></body></html>

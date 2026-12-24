@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cours · Le genou</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="ue4-genou.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#l3">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Sémiologie du genou</h1>
+<div class="sub">Ligaments et ménisques · épanchement · blocage · laxité et instabilité · tests · entorses · appareil extenseur</div></div>
+<div class="ref">UE 4<br>Sémiologie<br>orthopédique</div></header>
+<div class="legend"><span class="A">A</span> à savoir absolument &nbsp; <span class="B">B</span> à comprendre &nbsp;·&nbsp; LCA, LCP = ligament croisé antérieur, postérieur &nbsp;·&nbsp; Items liés : 361, 129, 363</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><b>LCA</b> : empêche le tibia d'<b>avancer</b>. Test roi : <b>Lachman</b>, à 20°.</li>
+<li><b>LCP</b> : empêche le tibia de <b>reculer</b>. <b>Tiroir postérieur</b>, à 70-90°.</li>
+<li><b>Craquement, gonflement immédiat, dérobement</b> → rupture du <b>LCA</b>.</li>
+<li><b>Blocage</b> : l'extension complète est impossible → <b>ménisque</b> (anse de seau).</li>
+<li><b>Laxité</b> = signe à l'examen. <b>Instabilité</b> = sensation du patient.</li>
+<li><b>Choc rotulien</b> = liquide dans l'articulation.</li>
+<li>Ne <b>décolle pas le talon</b> : <b>appareil extenseur</b> rompu → chirurgie.</li>
+<li><span class="r">Luxation du genou = urgence vasculaire</span> : artère poplitée.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Anatomie utile <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="230" viewBox="0 0 690 230" font-family="DejaVu Sans" font-size="10">
+<path d="M150 4h60l4 44q36 12 36 44q-8 26-36 24q-24-2-30-26q-6 24-30 26q-30 2-38-24q0-34 32-44z" fill="#fef3c7" stroke="#a16207" stroke-width="1.5"/>
+<path d="M112 146h140q4 20-24 30l-10 52h-64l-10-52q-34-10-32-30z" fill="#fef3c7" stroke="#a16207" stroke-width="1.5"/><path d="M98 160q12-6 18 6l-2 62h-14z" fill="#fde68a" stroke="#a16207"/>
+<path d="M116 126q26 14 50 14v6h-52z" fill="#60a5fa" stroke="#1d4ed8"/><path d="M250 126q-26 14-50 14v6h52z" fill="#60a5fa" stroke="#1d4ed8"/>
+<path d="M196 96L172 146" stroke="#7c3aed" stroke-width="7"/><path d="M168 96L194 146" stroke="#dc2626" stroke-width="8"/>
+<path d="M112 84L108 162" stroke="#16a34a" stroke-width="6"/><path d="M252 84L246 178" stroke="#16a34a" stroke-width="8"/>
+<text x="6" y="108" font-weight="bold" fill="#15803d">Lig. latéral</text><text x="6" y="122">externe → fibula</text><text x="264" y="108" font-weight="bold" fill="#15803d">Lig. latéral interne</text><text x="264" y="122">collé au ménisque interne</text><text x="264" y="146" font-weight="bold" fill="#1d4ed8">Ménisques</text><text x="264" y="172" font-weight="bold" fill="#b91c1c">LCA (rouge)</text><text x="264" y="188" font-weight="bold" fill="#6d28d9">LCP (violet)</text><text x="180" y="30" text-anchor="middle" fill="#92400e" font-weight="bold">fémur</text><text x="180" y="212" text-anchor="middle" fill="#92400e" font-weight="bold">tibia</text>
+<g transform="translate(446,16)"><text x="110" y="0" text-anchor="middle" font-weight="bold">Plateau tibial vu de dessus</text><ellipse cx="110" cy="76" rx="104" ry="60" fill="#fef3c7" stroke="#a16207"/><path d="M78 34q-50 0-54 42q4 42 54 42" fill="none" stroke="#1d4ed8" stroke-width="13"/><path d="M124 62a30 30 0 1 1 0 28" fill="none" stroke="#1d4ed8" stroke-width="13"/><circle cx="104" cy="48" r="6" fill="#dc2626"/><circle cx="106" cy="122" r="6" fill="#7c3aed"/><text x="66" y="80" text-anchor="middle" font-weight="bold">C</text><text x="152" y="80" text-anchor="middle" font-weight="bold">O</text><text x="42" y="158" text-anchor="middle">interne</text><text x="176" y="158" text-anchor="middle">externe</text><text x="110" y="184" text-anchor="middle" fill="#475569">Mémo : <tspan font-weight="bold">CItrOEn</tspan></text><text x="110" y="200" text-anchor="middle" fill="#475569">C = Interne, O = Externe</text></g></svg></div>
+<div class="box grey nb"><b>Appareil extenseur</b>, de haut en bas : <b>quadriceps → tendon quadricipital → rotule → tendon rotulien → tubérosité tibiale</b>.<br><b>Derrière</b> : artère <b>poplitée</b>, nerf tibial. <b>En dehors</b> : nerf <b>fibulaire</b>, au col de la fibula (releveurs du pied).</div>
+
+<h2 class="sec"><span class="n">2</span>Interroger <span class="A">A</span></h2>
+<table><tr><th style="width:34%">Le patient dit…</th><th>Penser à</th></tr>
+<tr><td>« Ça a <b>craqué</b>, gonflé tout de suite »</td><td>Sang dans le genou : <b>LCA</b>, ménisque, luxation de rotule, fracture</td></tr>
+<tr><td>« Il <b>se dérobe</b> »</td><td>LCA, ménisque, rotule, quadriceps faible</td></tr>
+<tr><td>« Il est <b>bloqué</b>, je ne peux plus tendre »</td><td><b>Ménisque</b> en anse de seau, corps étranger</td></tr>
+<tr><td>« Ça <b>accroche</b> », mais il plie et tend</td><td><b>Rotule</b></td></tr>
+<tr><td>Mal en <b>descendant</b> l'escalier, <b>assis longtemps</b> (signe du cinéma)</td><td>Fémoro-<b>patellaire</b></td></tr>
+<tr><td>Mal <b>debout</b>, à la marche, en <b>montant</b></td><td>Fémoro-<b>tibial</b></td></tr></table>
+
+<h2 class="sec"><span class="n">3</span>Examiner <span class="A">A</span></h2>
+<div class="box red nb"><b>Traumatisme et appui impossible : radiographie AVANT de tester.</b> Et toujours les <b>pouls</b> et le releveur du pied.</div>
+<div class="grid2"><div class="box blue"><h3>💧 Gonflé : où est le liquide ?</h3><b>Dans l'articulation</b> → <b>choc rotulien</b> : on chasse le liquide d'une main, la rotule tape sur le fémur.<br><b>Hémarthrose</b> (sang) : en quelques heures.<br><b>Hydarthrose</b> : plus lent.<br><b>Devant la rotule</b>, sous la peau → <b>hygroma</b> (carreleur).<br><b>Derrière</b> → <b>kyste poplité</b>. S'il se rompt, il imite une phlébite.</div>
+<div class="box orange"><h3>📐 Extension incomplète</h3><b>Flessum</b> : on ne peut pas tendre, <b>même en passif</b>.<br>Piège : un <b>récurvatum</b> de l'autre côté fait croire à un flessum.<br><b>Perte d'extension active</b> : le passif est bon, le talon ne décolle pas → <b>appareil extenseur</b>.</div></div>
+<table><tr><th style="width:21%">Structure</th><th>Test</th><th>Positif si</th></tr>
+<tr><td rowspan="2"><b>LCA</b></td><td><b>Lachman</b>, genou à <b>20°</b> : tirer le tibia en avant</td><td>Le tibia avance, <b>arrêt mou</b></td></tr>
+<tr><td><b>Ressaut rotatoire</b> (pivot shift, McIntosh)</td><td>Le genou <b>ressaute</b> : signe la rupture</td></tr>
+<tr><td><b>LCP</b></td><td><b>Tiroir postérieur</b> à 70-90°</td><td>Le tibia recule, <b>avalement</b> de la tubérosité</td></tr>
+<tr><td><b>Ligament interne</b></td><td><b>Valgus</b> forcé à 0° puis 30°</td><td>Ça bâille en dedans</td></tr>
+<tr><td><b>Ligament externe</b></td><td><b>Varus</b> forcé</td><td>Ça bâille en dehors</td></tr>
+<tr><td rowspan="3"><b>Ménisques</b></td><td><b>Palper l'interligne</b></td><td>Douleur exquise</td></tr>
+<tr><td><b>Grinding</b> (Apley) : à plat ventre, appuyer et tourner</td><td>Douleur</td></tr>
+<tr><td><b>McMurray</b> : plier, tourner, étendre. <b>Cabot</b> : ménisque externe</td><td>Douleur ou claquement</td></tr></table>
+<div class="cap">Bâillement <b>en extension complète</b> : lésion grave, un croisé est touché aussi</div>
+
+<h2 class="sec"><span class="n">4</span>Entorses et ménisques <span class="A">A</span></h2>
+<div class="grid2"><div class="box green"><h3>Entorse bénigne</h3>Ligament <b>étiré</b>, pas rompu. <b>Pas de laxité</b>.<br>Souvent le ligament interne.<br><span class="r">La douleur ne dit pas la gravité.</span><br>Trop douloureux ? Attelle, béquilles, <b>réexamen à 10-20 jours</b>.</div>
+<div class="box red"><h3>Entorse grave</h3><b>Rupture</b> d'un ligament.<br>Pivot-contact : foot, <b>ski</b>, rugby. Shoot dans le vide → LCA seul.<br><b>Fracture de Segond</b> (petit fragment du tibia externe) = LCA rompu.<br><b>IRM</b> (imagerie par résonance magnétique) : voit les croisés et les ménisques.</div></div>
+<div class="box violet nb"><b>Ménisque</b> : l'<b>interne</b> est touché bien plus souvent (moins mobile). <b>Jeune</b> : torsion, fissure verticale, <b>anse de seau</b>. <b>Après 45-50 ans</b> : usure, fissure horizontale, faire d'abord des <b>radiographies en charge</b> (arthrose). On <b>répare</b> dès qu'on peut.</div>
+
+<h2 class="sec"><span class="n">5</span>L'appareil extenseur <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="164" viewBox="0 0 690 164" font-family="DejaVu Sans" font-size="10"><defs><g id="gk"><path d="M20 6h34v64q10 14-4 28h-26q-14-16-4-30z" fill="#fef3c7" stroke="#a16207"/><path d="M18 106h36l-4 50h-28z" fill="#fef3c7" stroke="#a16207"/></g></defs>
+<use href="#gk" x="16"/><path d="M80 10V60" stroke="#be123c" stroke-width="7"/><ellipse cx="82" cy="74" rx="7" ry="13" fill="#fde68a" stroke="#a16207"/><path d="M81 88L68 118" stroke="#be123c" stroke-width="5"/><text x="58" y="160" text-anchor="middle"> </text>
+<use href="#gk" x="176"/><path d="M240 10V34" stroke="#be123c" stroke-width="7"/><path d="M234 44l12 10M246 44l-12 10" stroke="#dc2626" stroke-width="3"/><ellipse cx="240" cy="86" rx="7" ry="13" fill="#fde68a" stroke="#a16207"/><path d="M240 100L228 120" stroke="#be123c" stroke-width="5"/>
+<use href="#gk" x="346"/><path d="M410 10V50" stroke="#be123c" stroke-width="7"/><path d="M404 52h13v12h-13zM404 84h13v12h-13z" fill="#fde68a" stroke="#a16207"/><path d="M405 70l11 8M416 70l-11 8" stroke="#dc2626" stroke-width="3"/><path d="M410 97L398 120" stroke="#be123c" stroke-width="5"/>
+<use href="#gk" x="516"/><path d="M580 10V26" stroke="#be123c" stroke-width="7"/><ellipse cx="581" cy="42" rx="7" ry="13" fill="#fde68a" stroke="#a16207"/><path d="M575 70l12 10M587 70l-12 10" stroke="#dc2626" stroke-width="3"/><path d="M573 104L568 118" stroke="#be123c" stroke-width="5"/>
+<g font-weight="bold"><text x="96" y="80">Normal</text><text x="256" y="46">Tendon</text><text x="256" y="60">quadricipital</text><text x="428" y="70">Rotule</text><text x="428" y="84">cassée</text><text x="598" y="72">Tendon</text><text x="598" y="86">rotulien</text></g><g fill="#475569"><text x="256" y="76">creux <tspan font-weight="bold">au-dessus</tspan></text><text x="256" y="90">rotule basse</text><text x="428" y="100">trou au milieu</text><text x="598" y="102">rotule <tspan font-weight="bold">haute</tspan></text></g></svg></div>
+<div class="grid2"><div class="box red"><h3>Rupture complète</h3><b>Talon qui ne décolle pas</b>, encoche à la palpation.<br>Radiographie : hauteur de la rotule.<br>→ <b>Chirurgie</b> : un tendon rompu ne se recolle pas seul.<br>Fracture <b>verticale</b> de rotule : extension <b>conservée</b>.<br><b>Patella bipartita</b> : variante, bords lisses.</div>
+<div class="box orange"><h3>Luxation de la rotule</h3>Toujours <b>en dehors</b>, sur valgus et rotation. Sujet <b>jeune</b>.<br>Se réduit souvent toute seule en <b>étendant</b> le genou.<br>Douleur de l'<b>aileron interne</b>.<br>Rien à voir avec la <b>luxation du genou</b>.</div></div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>Genou qui a dégonflé, il remarche</b> : le LCA peut être rompu. Refais un Lachman.<br>
+<b>Luxation du genou réduite, pouls présents</b> : surveiller, <b>angioscanner</b> au moindre doute.<br>
+<b>Ponctionner un genou traumatique</b> : pas en routine. <b>Genou chaud sans choc</b> : oui, toujours.<br>
+<b>Billes de graisse</b> dans le sang ponctionné : fracture articulaire.<br>
+<b>Lachman impossible aux urgences</b> : la douleur fausse tout, on revoit.<br>
+<b>Pied tombant après un choc externe</b> : nerf fibulaire.<br>
+<b>Claquage</b> : il existe des grades. Le muscle, lui, cicatrise.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>IRM</b> imagerie par résonance magnétique · <b>LCA</b> ligament croisé antérieur · <b>LCP</b> ligament croisé postérieur</div>
+<div class="src">Source : cours de sémiologie du genou, UE 4, D1 2025-2026 · complété par les notions classiques · Fiches D1 2026-2027</div>
+</main></body></html>
