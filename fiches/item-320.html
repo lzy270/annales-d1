@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Item 320 · Myélome multiple</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-320.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#b9">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Item 320 · Myélome multiple</h1>
+<div class="sub">Gammapathie monoclonale · MGUS, indolent, symptomatique · CRAB · chaînes légères et rein · hypercalcémie · scanner sans injection</div></div>
+<div class="ref">Collège SFH<br>5<sup>e</sup> éd. 2024<br>item 320</div></header>
+<div class="legend"><span class="A">A</span> rang A &nbsp; <span class="B">B</span> rang B &nbsp;·&nbsp; MGUS (ou GMSI) = gammapathie monoclonale de signification indéterminée &nbsp;·&nbsp; Liens : 93 (compression médullaire) · 213 (anémie) · 267 (hypercalcémie) · 348 (insuffisance rénale aiguë)</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><b>Myélome</b> = prolifération de <b>plasmocytes</b> tumoraux dans la moelle, qui fabriquent une <b>immunoglobuline monoclonale</b>. Âge moyen : <b>70 ans</b>.</li>
+<li>Toujours précédé d'une <b>MGUS</b>. Risque de passage : <b>1 % par an</b>.</li>
+<li><b>CRAB</b> : hyper<b>C</b>alcémie, insuffisance <b>R</b>énale, <b>A</b>némie, atteinte osseuse (<b>B</b>one).</li>
+<li>Symptomatique = <b>≥ 10 % de plasmocytes</b> + au moins un signe <b>CRAB</b> ou un critère <b>SLiM</b>.</li>
+<li><b>20 %</b> des myélomes n'ont <span class="o">pas de pic</span> : seulement une <b>hypogammaglobulinémie</b> (chaînes légères).</li>
+<li>Os : <b>scanner corps entier sans injection</b>.</li>
+<li><span class="r">Interdits : AINS (anti-inflammatoires non stéroïdiens) et produit de contraste iodé.</span></li>
+<li>Urgences : <b>hypercalcémie</b>, <b>rein</b>, <b>compression médullaire</b>, <b>infection</b>, hyperviscosité.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Trois étapes d'une même maladie <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="208" viewBox="0 0 690 208" font-family="DejaVu Sans" font-size="10">
+<defs><marker id="d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#334155"/></marker></defs>
+<rect x="5" y="8" width="212" height="150" rx="14" fill="#dcfce7" stroke="#16a34a"/><text x="111" y="29" text-anchor="middle" font-weight="bold" font-size="12.5" fill="#15803d">MGUS</text>
+<text x="18" y="52">Pic <tspan font-weight="bold">&lt; 30 g/L</tspan></text><text x="18" y="70">ET plasmocytes <tspan font-weight="bold">&lt; 10 %</tspan></text><text x="18" y="88">ET <tspan font-weight="bold">aucun CRAB</tspan></text><text x="111" y="118" text-anchor="middle" fill="#64748b">plus de 5 % des gens après 70 ans</text><text x="111" y="143" text-anchor="middle" font-weight="bold" fill="#15803d">Surveillance annuelle</text>
+<path d="M220 83 h16" stroke="#334155" stroke-width="2" marker-end="url(#d)"/>
+<rect x="242" y="8" width="206" height="150" rx="14" fill="#fef9c3" stroke="#ca8a04"/><text x="345" y="29" text-anchor="middle" font-weight="bold" font-size="12.5" fill="#a16207">Myélome indolent</text>
+<text x="255" y="52">Pic <tspan font-weight="bold">≥ 30 g/L</tspan></text><text x="255" y="70">OU plasmocytes <tspan font-weight="bold">≥ 10 %</tspan></text><text x="255" y="88">ET ni CRAB ni SLiM</text><text x="345" y="143" text-anchor="middle" font-weight="bold" fill="#a16207">Suivi tous les 3 à 6 mois</text>
+<path d="M451 83 h16" stroke="#334155" stroke-width="2" marker-end="url(#d)"/>
+<rect x="473" y="8" width="212" height="150" rx="14" fill="#fecaca" stroke="#dc2626"/><text x="579" y="29" text-anchor="middle" font-weight="bold" font-size="12.5" fill="#b91c1c">Myélome symptomatique</text>
+<text x="486" y="52">Plasmocytes <tspan font-weight="bold">≥ 10 %</tspan></text><text x="486" y="67">(ou plasmocytome prouvé)</text><text x="486" y="88">ET <tspan font-weight="bold">CRAB</tspan> et/ou <tspan font-weight="bold">SLiM</tspan></text><text x="579" y="143" text-anchor="middle" font-weight="bold" fill="#b91c1c">Traitement</text>
+<path d="M10 180 H680" stroke="#94a3b8" stroke-width="3" marker-end="url(#d)"/><text x="345" y="200" text-anchor="middle" fill="#64748b">Une MGUS à IgM évolue plutôt vers une maladie de Waldenström que vers un myélome</text></svg></div>
+<div class="grid2"><table style="margin:0"><tr><th>CRAB <span class="A">A</span></th><th>Seuil</th></tr>
+<tr><td><b>C</b>alcium</td><td>&gt; <b>2,75 mmol/L</b> (corrigé par l'albumine)</td></tr><tr><td><b>R</b>ein</td><td>créatinine &gt; <b>177 µmol/L</b> ou clairance &lt; 40 mL/min</td></tr><tr><td><b>A</b>némie</td><td>hémoglobine &lt; <b>10 g/dL</b>, ou perte de plus de 2 g/dL</td></tr><tr><td><b>B</b>one (os)</td><td>au moins <b>une</b> lésion lytique ≥ 5 mm</td></tr></table>
+<table style="margin:0"><tr><th>SLiM</th><th>Traiter même sans CRAB</th></tr><tr><td><b>S</b>ixty</td><td>plasmocytes ≥ <b>60 %</b></td></tr><tr><td><b>Li</b>ght</td><td>rapport des chaînes légères ≥ <b>100</b></td></tr><tr><td><b>M</b>RI (IRM)</td><td>au moins <b>2 lésions focales</b></td></tr></table></div>
+
+<h2 class="sec"><span class="n">2</span>Comment il se révèle <span class="A">A</span></h2>
+<table style="break-inside:auto"><tr><th style="width:21%">Signe</th><th>Ce qu'il faut retenir</th></tr>
+<tr><td><b class="r">Os</b><br>2 patients sur 3</td><td>Douleurs du <b>rachis, des côtes, du bassin</b>, inflammatoires, qui réveillent la nuit<br>Fractures pathologiques, tassements<br><span class="r">Compression médullaire ou queue de cheval : IRM (imagerie par résonance magnétique) et avis chirurgical en urgence</span></td></tr>
+<tr><td><b class="o">Anémie</b><br>70 %</td><td>Normochrome <b>normocytaire arégénérative</b>. Autres lignées conservées<br>Hématies <b>en rouleaux</b> au frottis</td></tr>
+<tr><td><b class="bl">Hypercalcémie</b><br>15 à 30 %</td><td>Soif, polyurie, constipation, douleurs abdominales, <b>confusion</b><br>Risque de trouble du rythme : <b>ECG</b> (électrocardiogramme) systématique</td></tr>
+<tr><td><b style="color:#6d28d9">Rein</b><br>20 %</td><td>Surtout la <b>néphropathie à cylindres</b> (voir plus bas), et l'hypercalcémie ou un médicament toxique</td></tr>
+<tr><td><b class="g">Infections</b></td><td>Pneumocoque, Haemophilus, méningocoque : les immunoglobulines <b>normales</b> s'effondrent</td></tr>
+<tr><td><b>Fortuit</b></td><td>Électrophorèse anormale, protidémie haute, vitesse de sédimentation élevée</td></tr></table>
+
+<h2 class="sec"><span class="n">3</span>Prouver la protéine monoclonale <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="172" viewBox="0 0 690 172" font-family="DejaVu Sans" font-size="9.5">
+<g fill="none" stroke-width="2"><path d="M15 130 q12 0 18 -4 q8 -92 14 0 q8 4 16 1 q8 -8 14 1 q8 -12 16 0 q10 -14 18 1 q24 -26 50 1 h10" stroke="#16a34a"/><path d="M190 130 q12 0 18 -4 q8 -72 14 0 q8 4 16 1 q8 -8 14 1 q8 -10 16 0 q10 -10 18 1 h14 q7 -170 14 0 h26" stroke="#dc2626"/><path d="M365 130 q12 0 18 -4 q8 -88 14 0 q8 4 16 1 q8 -10 14 1 q8 -14 16 0 q10 -12 18 1 q24 -4 50 1 h10" stroke="#c2410c"/><path d="M540 130 q12 0 18 -4 q8 -60 14 0 q8 4 16 1 q8 -10 14 1 q8 -10 16 0 q8 -12 14 -8 q24 -70 50 9 h6" stroke="#2563eb"/></g>
+<g stroke="#cbd5e1"><path d="M12 131 h160 M187 131 h160 M362 131 h160 M537 131 h148"/></g>
+<g text-anchor="middle" font-weight="bold" font-size="10.5"><text x="92" y="16" fill="#15803d">Normale</text><text x="267" y="16" fill="#b91c1c">Pic étroit : monoclonal</text><text x="442" y="16" fill="#c2410c">Gamma effondrées</text><text x="612" y="16" fill="#1d4ed8">Dôme large : polyclonal</text></g>
+<g text-anchor="middle" fill="#334155"><text x="92" y="150">albumine puis petites bosses</text><text x="267" y="150">myélome ou MGUS</text><text x="267" y="164" font-weight="bold">→ immunofixation</text><text x="442" y="150">myélome à chaînes légères ? LLC ?</text><text x="442" y="164" font-weight="bold">→ chaînes libres et urines</text><text x="612" y="150">inflammation, cirrhose,</text><text x="612" y="164">infection chronique</text></g></svg>
+<div class="cap">Schéma simplifié d'électrophorèse des protéines sériques · LLC = leucémie lymphoïde chronique</div></div>
+<div class="grid2"><div class="box blue"><h3>Dans le sang</h3><ul><li><b>Électrophorèse</b> : montre et mesure le pic (80 % des cas).</li><li><b>Immunofixation</b> : donne le type. <b>IgG</b> 2/3, IgA 1/3. <b>Kappa</b> 2/3, lambda 1/3.</li><li><b>Chaînes légères libres</b> : indispensables si pas de pic.</li><li>Dosage pondéral : les autres immunoglobulines sont basses.</li></ul></div>
+<div class="box violet"><h3>Dans les urines</h3><ul><li><b>Protéinurie des 24 h</b>, électrophorèse, immunofixation.</li><li>Chaînes légères d'un seul type = <b>protéinurie de Bence-Jones</b>.</li><li><span class="r">La bandelette ne la voit pas</span> : elle détecte l'albumine.</li><li><b>Albumine &gt; 1 g/24 h</b> → atteinte du glomérule : amylose AL ou maladie de Randall.</li></ul></div></div>
+<div class="box green nb"><h3>Et la moelle</h3><b>Myélogramme</b> : plus de 10 % de plasmocytes, souvent anormaux. Il permet aussi la cytogénétique. Plus de 5 % de plasmocytes dans le <b>sang</b> = <b>leucémie à plasmocytes</b>, forme grave.</div>
+
+<h2 class="sec"><span class="n">4</span>Le rein du myélome <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="150" viewBox="0 0 690 150" font-family="DejaVu Sans" font-size="10">
+<rect x="5" y="8" width="335" height="134" rx="14" fill="#fef2f2" stroke="#dc2626"/><text x="172" y="28" text-anchor="middle" font-weight="bold" font-size="10.5" fill="#b91c1c">TUBULE : néphropathie à cylindres (fréquent)</text>
+<path d="M25 50 h95 q18 0 18 18 v16 q0 18 -18 18 H25" fill="none" stroke="#b45309" stroke-width="3"/><rect x="50" y="68" width="62" height="16" rx="8" fill="#f59e0b"/><text x="81" y="79" text-anchor="middle" font-size="8.5" font-weight="bold">bouchon</text>
+<text x="155" y="55">Les chaînes légères précipitent</text><text x="155" y="72">Insuffisance rénale <tspan font-weight="bold">aiguë</tspan> isolée</text><text x="155" y="89">Protéinurie : <tspan font-weight="bold">chaînes légères</tspan></text><text x="22" y="122" fill="#b91c1c" font-weight="bold">Favorisée par : déshydratation, hypercalcémie, AINS,</text><text x="22" y="136" fill="#b91c1c" font-weight="bold">iode, infection</text>
+<rect x="350" y="8" width="335" height="134" rx="14" fill="#f5f3ff" stroke="#7c3aed"/><text x="517" y="28" text-anchor="middle" font-weight="bold" font-size="11.5" fill="#6d28d9">GLOMÉRULE : dépôts (rare)</text>
+<circle cx="392" cy="76" r="27" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/><path d="M377 72 q8 -14 15 0 q8 14 15 0 M379 88 q8 -12 14 0 q7 10 13 -2" stroke="#6d28d9" fill="none" stroke-width="2.5"/>
+<text x="432" y="55">Amylose AL, maladie de Randall</text><text x="432" y="72">Protéinurie faite d'<tspan font-weight="bold">albumine</tspan></text><text x="432" y="89">Syndrome néphrotique possible</text><text x="365" y="128" fill="#6d28d9" font-weight="bold">Amylose : grosse langue, cœur, nerfs</text></svg></div>
+
+<h2 class="sec"><span class="n">5</span>Imagerie et pronostic</h2>
+<table><tr><th style="width:26%">Examen</th><th>Place</th></tr>
+<tr><td><b>Scanner osseux corps entier</b></td><td><b>Référence</b> pour les lésions lytiques. <span class="r">Sans injection</span></td></tr>
+<tr><td><b>IRM rachis et bassin</b></td><td>La plus sensible pour la moelle osseuse. <b>Indispensable si compression</b>, et dans le myélome indolent</td></tr>
+<tr><td><b>TEP-scanner</b> (tomographie par émission de positons)</td><td>Au diagnostic et pour la réponse. Le meilleur pour la maladie <b>hors de l'os</b></td></tr>
+<tr><td><b>Radiographies</b></td><td>Plus recommandées pour le bilan. Aspect classique : lacunes <b>à l'emporte-pièce</b>, sans réaction autour</td></tr></table>
+<div class="box orange nb"><h3>Pronostic : score R-ISS (International Staging System révisé) <span class="B">B</span></h3><b>Bêta-2-microglobuline</b> haute + <b>albumine</b> basse · <b>LDH</b> (lactate déshydrogénase) hautes · cytogénétique : <b>del(17p)</b>, t(4;14), t(14;16).<br>Aggravent aussi : maladie extramédullaire, plasmocytes circulants, insuffisance rénale, fragilité.</div>
+
+<h2 class="sec"><span class="n">6</span>Prise en charge <span class="B">B</span></h2>
+<div class="box red nb"><h3>🚨 Hypercalcémie <span class="A">A</span></h3><b>Hydratation</b> par sérum physiologique + <b>bisphosphonate</b> intraveineux + ECG, puis traitement du myélome.</div>
+<div class="grid2" style="margin-top:9px"><div class="box violet"><h3>Traitement du myélome</h3><ul><li><b>Jusqu'à 70 ans, en forme</b> : induction (4 à 6 cycles) → <b>melphalan forte dose + autogreffe</b> → consolidation → <b>lénalidomide</b> d'entretien.</li><li><b>Sinon</b> : lénalidomide + dexaméthasone + daratumumab (anti-CD38), par exemple.</li><li>Rechute constante, non curable, mais survie médiane proche de <b>10 ans</b>.</li></ul></div>
+<div class="box green"><h3>Soins de support</h3><ul><li>Douleur : <b>palier 3</b>, radiothérapie locale, vertébroplastie. <span class="r">Jamais d'AINS.</span></li><li>Os : <b>bisphosphonates</b> chaque mois, 2 ans. <b>Bilan dentaire avant</b> (ostéonécrose de mâchoire).</li><li>Infections : <b>vaccins</b> pneumocoque et grippe, valaciclovir, cotrimoxazole selon le traitement.</li><li>Anémie : EPO (érythropoïétine), transfusion.</li></ul></div></div>
+<table><tr><th>Médicament <span class="B">B</span></th><th>Toxicité à connaître</th></tr>
+<tr><td><b>Bortézomib</b> (inhibiteur du protéasome)</td><td><b>Neuropathie</b>, zona, thrombopénie</td></tr><tr><td><b>Lénalidomide, thalidomide</b> (immunomodulateurs)</td><td><b>Thrombose</b> ; neuropathie avec le thalidomide ; cytopénies avec le lénalidomide</td></tr><tr><td><b>Carfilzomib</b></td><td>Cœur, rein, hypertension</td></tr><tr><td><b>Anti-CD38</b></td><td>Réaction à la première perfusion</td></tr></table>
+
+<h2 class="sec"><span class="n">7</span>Autres gammapathies <span class="B">B</span></h2>
+<div class="grid2"><div class="box teal"><h3>Maladie de Waldenström</h3>Lymphome B indolent, pic <b>IgM</b>.<br><b>Lymphoplasmocytes</b> dans la moelle, <b>foie et rate</b>, <b>hyperviscosité</b> (maux de tête, vision floue, saignements), neuropathie.<br><span class="o">Pas de lésion osseuse lytique</span> en règle générale.</div>
+<div class="box grey"><h3>Autres causes d'un pic</h3>Leucémie lymphoïde chronique, lymphome de la zone marginale, <b>amylose AL</b> (chaînes légères lambda le plus souvent).</div></div>
+
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>Pic à 15 g/L et rien d'autre</b> : MGUS, on surveille.<br>
+<b>Protidémie et électrophorèse sans pic</b> : n'éliminent pas un myélome à chaînes légères.<br>
+<b>Bandelette négative</b> + protéinurie des 24 h élevée = chaînes légères.<br>
+<b>Lésions condensantes</b> : penser métastase (prostate), pas myélome.<br>
+<b>Scintigraphie osseuse</b> : souvent faussement normale dans le myélome.<br>
+<b>Pic IgM</b> : Waldenström, presque jamais un myélome.<br>
+<b>Syndrome de Richter</b> : c'est la leucémie lymphoïde chronique.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>AINS</b> anti-inflammatoires non stéroïdiens · <b>AL</b> amylose à chaînes légères · <b>CRAB</b> calcium, rein, anémie, os (bone) · <b>ECG</b> électrocardiogramme · <b>EPO</b> érythropoïétine · <b>IgA / IgG / IgM</b> immunoglobulines A / G / M · <b>IRM</b> imagerie par résonance magnétique · <b>LDH</b> lactate déshydrogénase · <b>MGUS / GMSI</b> gammapathie monoclonale de signification indéterminée · <b>R-ISS</b> International Staging System révisé · <b>SLiM</b> soixante pour cent, chaînes légères (light), IRM (MRI) · <b>TEP</b> tomographie par émission de positons</div>
+<div class="src">Source : Collège d'Hématologie (SFH), 5<sup>e</sup> éd. 2024, item 320 · scintigraphie, lésions condensantes et signes d'hyperviscosité : notions classiques ajoutées · Fiches D1 2026-2027</div>
+</main></body></html>
