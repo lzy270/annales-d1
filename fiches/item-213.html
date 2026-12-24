@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Item 213 · Anémie</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-213.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#b1">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Item 213 · Anémie chez l'adulte et l'enfant</h1>
+<div class="sub">VGM puis réticulocytes · carence en fer · inflammation · thalassémie · B12 et folates · hémolyse · drépanocytose · urgences</div></div>
+<div class="ref">Collège SFH<br>5<sup>e</sup> éd. 2024<br>item 213</div></header>
+<div class="legend"><span class="A">A</span> rang A &nbsp; <span class="B">B</span> rang B &nbsp;·&nbsp; VGM = volume globulaire moyen &nbsp;·&nbsp; Liens : 212 (hémogramme) · 219 (fer) · 316 (syndromes myélodysplasiques) · 329 (transfusion)</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li>L'anémie est un <b>signe</b>, jamais un diagnostic : il faut toujours une cause.</li>
+<li>Seuils : <b>homme &lt; 130 g/L</b>, <b>femme &lt; 120 g/L</b>, <b>femme enceinte &lt; 110 g/L</b> (105 au 2<sup>e</sup> trimestre).</li>
+<li>La démarche : <b>① VGM</b>, puis <b>② réticulocytes</b> si l'anémie n'est pas microcytaire. Seuil : <b>120 G/L</b>.</li>
+<li><b>Microcytaire</b> → <b>ferritine</b> d'abord. Basse = carence en fer, sans autre dosage.</li>
+<li>Carence en fer chez l'homme ou la femme ménopausée → <span class="r">endoscopies : chercher un cancer du côlon</span>.</li>
+<li><b>Macrocytaire arégénérative</b> → <b>B12 et folates</b> avant tout traitement. <span class="r">Jamais de folates seuls.</span></li>
+<li><b>Régénérative</b> → saignement ou <b>hémolyse</b> : haptoglobine, bilirubine, LDH, <b>frottis et Coombs direct</b>.</li>
+<li>La gravité dépend surtout de la <b>vitesse d'installation</b> et du <b>terrain</b>, pas seulement du chiffre.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Définir et juger la gravité <span class="A">A</span></h2>
+<div class="grid2"><table style="margin:0"><tr><th>Qui</th><th>Hémoglobine</th></tr><tr><td>Homme</td><td><b>&lt; 130 g/L</b></td></tr><tr><td>Femme</td><td><b>&lt; 120 g/L</b></td></tr><tr><td>Femme enceinte</td><td><b>&lt; 110 g/L</b> (T1, T3), <b>&lt; 105</b> (T2)</td></tr><tr><td>Nouveau-né</td><td><b>&lt; 140 g/L</b></td></tr><tr><td>Avant 6 ans <span class="B">B</span></td><td>&lt; 110 g/L</td></tr><tr><td>6 à 14 ans <span class="B">B</span></td><td>&lt; 120 g/L</td></tr></table>
+<div class="box red"><h3>🚨 Mal tolérée si…</h3><ul><li>Dyspnée de repos ou au moindre effort.</li><li><b>Angor</b>, signes d'ischémie.</li><li>Tachycardie mal supportée, hypotension.</li><li>Vertiges, lipothymies.</li></ul><b>Transfuser</b> : souvent sous 80 g/L, plus haut si cœur malade, plus bas si anémie chronique bien supportée.</div></div>
+<div class="box orange nb"><b>Fausse anémie</b> (trop de plasma) : grossesse, grosse rate, gros pic monoclonal IgM ou IgA, insuffisance cardiaque sévère.<br><b>Sujet âgé</b> : mêmes seuils que l'adulte jeune. L'âge n'explique pas une anémie.</div>
+<div class="box blue nb" style="margin-top:8px"><h3>L'examen oriente</h3><b>Ictère + grosse rate</b> → hémolyse · <b>ongles creux, perlèche, pica</b> → fer · <b>langue lisse, signes neurologiques</b> → B12 · <b>angiomes, ascite</b> → cirrhose · <b>purpura, fièvre</b> → atteinte de la moelle · <b>ganglions, rate</b> → hémopathie</div>
+
+<h2 class="sec"><span class="n">2</span>L'arbre à connaître par cœur <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="330" viewBox="0 0 690 330" font-family="DejaVu Sans" font-size="9.6">
+<g stroke="#64748b" stroke-width="1.8" fill="none"><path d="M345 40V56H115V70M345 56V70M345 56H575V70"/><path d="M115 104V122M460 104V118H345M460 118H575V104M460 118V128M460 162V176H310V190M460 176H590V190"/></g>
+<rect x="265" y="8" width="160" height="33" rx="10" fill="#1e293b"/><text x="345" y="29" text-anchor="middle" fill="#fff" font-weight="bold" font-size="12">Anémie : VGM ?</text>
+<g font-weight="bold" text-anchor="middle" font-size="10.5"><rect x="20" y="70" width="190" height="34" rx="9" fill="#fecaca" stroke="#dc2626"/><text x="115" y="91" fill="#991b1b">MICRO &lt; 80 fL</text><rect x="262" y="70" width="166" height="34" rx="9" fill="#e2e8f0" stroke="#64748b"/><text x="345" y="91">NORMO 80 à 100 fL</text><rect x="480" y="70" width="190" height="34" rx="9" fill="#ddd6fe" stroke="#7c3aed"/><text x="575" y="91" fill="#5b21b6">MACRO &gt; 100 fL</text>
+<path d="M345 104v14" stroke="#64748b" stroke-width="1.8"/><rect x="20" y="122" width="190" height="30" rx="9" fill="#fff7ed" stroke="#ea580c"/><text x="115" y="141" fill="#9a3412">FERRITINE (± CRP)</text><rect x="370" y="128" width="180" height="34" rx="9" fill="#dbeafe" stroke="#2563eb"/><text x="460" y="149" fill="#1e40af">RÉTICULOCYTES</text></g>
+<path d="M115 152v12" stroke="#64748b" stroke-width="1.8"/>
+<rect x="8" y="164" width="214" height="152" rx="10" fill="#fff" stroke="#ea580c"/><text x="20" y="184" font-weight="bold" fill="#b91c1c">Basse : carence en fer</text><text x="20" y="199">→ chercher le saignement</text><text x="20" y="224" font-weight="bold" fill="#c2410c">Haute + CRP haute : inflammation</text><text x="20" y="239">→ traiter la cause, pas de fer</text><text x="20" y="264" font-weight="bold" fill="#6d28d9">Normale + CRP normale :</text><text x="20" y="279" font-weight="bold" fill="#6d28d9">thalassémie</text><text x="20" y="294">→ étude de l'hémoglobine</text><text x="20" y="309" fill="#64748b">(rare : autres anémies)</text>
+<rect x="232" y="190" width="224" height="126" rx="10" fill="#fff" stroke="#2563eb"/><text x="344" y="209" text-anchor="middle" font-weight="bold" fill="#1e40af">BAS &lt; 120 G/L : la moelle</text><text x="242" y="229"><tspan font-weight="bold">Normo</tspan> : inflammation, rein, thyroïde,</text><text x="242" y="243">foie ; sinon myélogramme</text><text x="242" y="265"><tspan font-weight="bold">Macro</tspan> : alcool, cirrhose, thyroïde,</text><text x="242" y="279">médicaments ; puis B12, folates ;</text><text x="242" y="293">sinon myélogramme : syndrome</text><text x="242" y="307">myélodysplasique</text>
+<rect x="466" y="190" width="216" height="126" rx="10" fill="#fff" stroke="#16a34a"/><text x="574" y="209" text-anchor="middle" font-weight="bold" fill="#15803d">HAUTS &gt; 120 G/L : la périphérie</text><text x="476" y="231"><tspan font-weight="bold">Hémorragie</tspan> aiguë (après 3 à 5 jours)</text><text x="476" y="255"><tspan font-weight="bold">Hémolyse</tspan> : haptoglobine basse,</text><text x="476" y="269">bilirubine libre et LDH hautes</text><text x="476" y="288" font-weight="bold" fill="#b91c1c">→ frottis + Coombs direct</text><text x="476" y="308" fill="#64748b">Reprise de la moelle (chimio, B12)</text></svg>
+<div class="cap">CRP = protéine C réactive · LDH = lactate déshydrogénase · Les réticulocytes ne servent pas devant une microcytose</div></div>
+
+<h2 class="sec"><span class="n">3</span>Anémies microcytaires <span class="A">A</span></h2>
+<table><tr><th style="width:17%"></th><th>Carence en fer</th><th>Inflammation</th><th>Thalassémie mineure</th></tr>
+<tr><td><b>Ferritine</b></td><td><b class="r">Basse</b> (suffit au diagnostic)</td><td>Normale ou <b>haute</b></td><td>Normale</td></tr>
+<tr><td><b>Transferrine</b></td><td><b>Haute</b></td><td><b>Basse</b></td><td>Normale</td></tr>
+<tr><td><b>Saturation</b></td><td>Basse</td><td>Basse</td><td>Normale</td></tr>
+<tr><td><b>CRP</b></td><td>Normale</td><td><b>Haute</b></td><td>Normale</td></tr>
+<tr><td><b>Globules rouges</b></td><td>Diminués</td><td>Diminués</td><td><b>Nombreux</b>, microcytose marquée</td></tr>
+<tr><td><b>Indice en plus</b></td><td>Plaquettes souvent hautes</td><td>D'abord <b>normocytaire</b>, micro après 6 à 8 semaines</td><td>Famille, origine méditerranéenne, africaine, asiatique</td></tr></table>
+<div class="grid2"><div class="box red"><h3>Carence en fer : la cause</h3><ul><li>Première cause d'anémie au <b>monde</b>.</li><li>Femme réglée : <b>gynécologique</b> d'abord.</li><li>Homme, femme ménopausée : <b>digestif</b>.<br><span class="r">Endoscopies haute et basse</span>, même si on trouve une petite lésion bénigne ou si la recherche de sang est négative.</li><li>Autres : maladie cœliaque, apports faibles (nourrisson), grossesses rapprochées.</li><li>Penser à ce qui aide à saigner : AINS (anti-inflammatoires non stéroïdiens), anticoagulant, maladie de Willebrand.</li></ul></div>
+<div class="box green"><h3>Carence en fer : traiter</h3><ul><li><b>Fer ferreux par la bouche</b>, 100 à 200 mg par jour.</li><li>Au moins <b>3 mois</b>, jusqu'à une <b>ferritine normale</b>.</li><li>Prévenir : <b>selles noires</b>, nausées. Le thé gêne l'absorption.</li><li>Crise réticulocytaire à <b>7-10 jours</b>, puis environ +10 g/L par semaine.</li><li>Échec : mauvaise prise, malabsorption, saignement qui continue, thalassémie.</li><li>Fer intraveineux : intolérance, malabsorption, urgence.</li></ul></div></div>
+<div class="box orange nb"><h3>⚠️ Ferritine « normale » avec une CRP haute</h3>Elle peut cacher une carence. Sous <b>100 µg/L</b> en contexte inflammatoire, pense à une <b>anémie mixte</b>. Le coefficient de saturation de la transferrine aide.</div>
+<div class="box violet nb" style="margin-top:8px"><h3>Thalassémies <span class="B">B</span></h3>
+<b>Bêta</b> (Méditerranée) : <b>hémoglobine A2 augmentée</b> dans la forme mineure. Forme majeure = maladie de Cooley, transfusions à vie.<br>
+<b>Alpha</b> (Asie, Afrique), 4 gènes : 1 perdu = petite microcytose sans anémie · 2 = forme mineure, <b>électrophorèse souvent normale</b> · 3 = hémoglobinose H, hémolyse · 4 = mort du fœtus.<br>
+<b>Pas de fer</b> sans carence prouvée. <b>Conseil génétique</b> : tester le conjoint.</div>
+
+<h2 class="sec"><span class="n">4</span>Anémies normocytaires arégénératives <span class="A">A</span></h2>
+<div class="grid2"><div class="box blue"><h3>D'abord : prise de sang</h3><b>CRP</b> → inflammation récente<br><b>Créatinine</b> → insuffisance rénale (manque d'EPO, érythropoïétine, surtout sous 30 mL/min)<br><b>TSH</b> (thyréostimuline) → hypothyroïdie<br><b>Bilan du foie</b> → cirrhose<br><b>Électrophorèse</b> → myélome</div>
+<div class="box violet"><h3>Ensuite : myélogramme</h3>Si tout est négatif ou si une autre lignée est touchée.<br><b>Moelle pauvre</b> : aplasie, fibrose → biopsie.<br><b>Moelle envahie</b> : leucémie, myélome, lymphome, métastase.<br><b>Érythroblastes absents</b> : érythroblastopénie (parvovirus B19, thymome, médicament). Réticulocytes &lt; 10 G/L.</div></div>
+
+<h2 class="sec"><span class="n">5</span>Carences en B12 et en folates <span class="A">A</span></h2>
+<div class="box grey nb">Points communs : anémie <b>très macrocytaire</b> (VGM souvent &gt; 120 fL), <b>arégénérative</b>, parfois pancytopénie. Neutrophiles <b>hypersegmentés</b>. Moelle « bleue », mégaloblastes.<br><span class="o">Haptoglobine basse et LDH hautes sont possibles</span> : les cellules meurent dans la moelle, mais les réticulocytes restent bas.</div>
+<table><tr><th style="width:18%"></th><th>Vitamine B12</th><th>Folates (B9)</th></tr>
+<tr><td><b>Réserves</b></td><td><b>4 ans</b></td><td><b>3 à 4 mois</b></td></tr>
+<tr><td><b>Causes</b></td><td><b>Maldigestion</b> du sujet âgé (la plus fréquente), metformine, antiacides<br><b>Maladie de Biermer</b><br>Gastrectomie, iléon malade ou retiré, végétalisme strict</td><td><b>Dénutrition</b>, <b>alcool</b><br>Grossesse, hémolyse chronique<br>Maladie cœliaque, maladie de Crohn<br>Méthotrexate, cotrimoxazole, antiépileptiques</td></tr>
+<tr><td><b>Neurologie</b></td><td><b class="r">OUI</b> : paresthésies, ataxie, Babinski = <b>sclérose combinée de la moelle</b></td><td><b>Non</b><br>Mais risque de spina bifida pendant la grossesse</td></tr>
+<tr><td><b>Traitement</b></td><td>Injections de 1 000 µg : <b>10 doses</b>, puis tous les 1 à 3 mois <b>à vie</b> si Biermer. Voie orale à forte dose possible dans certaines formes</td><td><b>Acide folique</b> 5 mg par jour, 2 à 3 semaines<br>Acide folinique si médicament antifolate</td></tr></table>
+<div class="grid2"><div class="box teal"><h3>Maladie de Biermer</h3>Gastrite <b>auto-immune</b> : plus de facteur intrinsèque.<br>Femme, plus de 50 ans, <b>langue lisse</b>, vitiligo, thyroïdite.<br><b>Anti-facteur intrinsèque</b> : très spécifiques, absents dans 30 % des cas.<br><b>Anti-cellules pariétales</b> : 75 %, peu spécifiques. Gastrine haute.<br><span class="r">Fibroscopie tous les 3 ans</span> : risque de tumeur de l'estomac.</div>
+<div class="box red"><h3>⛔ La règle d'or</h3>Folates seuls chez un patient carencé en B12 = <b>aggravation neurologique irréversible</b>.<br><br>Résultats pas encore là et traitement urgent ? On donne <b>les deux vitamines</b>, après le prélèvement.</div></div>
+
+<h2 class="sec"><span class="n">6</span>Hémolyses <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="150" viewBox="0 0 690 150" font-family="DejaVu Sans" font-size="10">
+<rect x="5" y="6" width="335" height="138" rx="14" fill="#fef2f2" stroke="#dc2626"/><text x="172" y="26" text-anchor="middle" font-weight="bold" font-size="12" fill="#b91c1c">INTRAVASCULAIRE : brutale</text>
+<rect x="20" y="44" width="96" height="40" rx="18" fill="#fecaca" stroke="#dc2626"/><path d="M40 64l8-8 6 9-9 7z M66 58l10-3 3 11-9 3z M90 68l7-8 8 7-8 8z" fill="#b91c1c"/><text x="16" y="100">éclate dans le sang</text>
+<text x="150" y="50">Douleurs <tspan font-weight="bold">lombaires</tspan>, frissons, choc</text><text x="150" y="67">Urines <tspan font-weight="bold">porto</tspan>, insuffisance rénale</text><text x="150" y="84">Haptoglobine effondrée</text><text x="20" y="122" fill="#b91c1c" font-weight="bold">Ictère et réticulocytes arrivent en retard</text><text x="20" y="137">Type : déficit en G6PD, accident transfusionnel</text>
+<rect x="350" y="6" width="335" height="138" rx="14" fill="#fffbeb" stroke="#d97706"/><text x="517" y="26" text-anchor="middle" font-weight="bold" font-size="12" fill="#b45309">INTRATISSULAIRE : chronique</text>
+<path d="M372 50q46-22 62 8q8 30-30 32q-44 2-32-40z" fill="#be123c" opacity=".85"/><text x="364" y="106">rate, macrophages</text>
+<text x="462" y="50" font-weight="bold">Pâleur + ictère + grosse rate</text><text x="462" y="67">Bilirubine libre haute</text><text x="462" y="84">Calculs biliaires possibles</text><text x="365" y="137">Type : sphérocytose, auto-immune à IgG</text></svg></div>
+<div class="box red nb"><h3>Deux examens en premier : frottis et Coombs direct</h3>
+<b>Coombs positif</b> → auto-immune (anticorps chauds IgG ou froids IgM), transfusion, médicament, nouveau-né.<br>
+<b>Schizocytes + plaquettes basses</b> → <span class="r">microangiopathie thrombotique</span> : PTT (purpura thrombotique thrombocytopénique), SHU (syndrome hémolytique et urémique).<br>
+<b>Fièvre</b> → <span class="r">paludisme</span> (frottis) et hémocultures.<br>
+<b>Drépanocytes, sphérocytes</b> → maladie du globule rouge.</div>
+<table><tr><th>Maladie constitutionnelle</th><th>Transmission</th><th>À retenir</th></tr>
+<tr><td><b>Sphérocytose</b> (Minkowski-Chauffard)</td><td>Dominante</td><td>Membrane. Hémolyse chronique, <b>test à l'EMA</b> (éosine-5-maléimide). Splénectomie si symptômes</td></tr>
+<tr><td><b>Déficit en G6PD</b> (glucose-6-phosphate déshydrogénase)</td><td><b>Liée à l'X</b></td><td>Crise 1 à 3 jours après <b>fèves</b>, médicament oxydant, infection. Doser <b>à distance</b> de la crise</td></tr>
+<tr><td><b>Déficit en pyruvate kinase</b></td><td>Récessive</td><td>Hémolyse chronique avec grosse rate</td></tr>
+<tr><td><b>Drépanocytose</b></td><td>Récessive</td><td>Hémoglobine S. Voir ci-dessous</td></tr>
+<tr><td><b>HPN</b> (hémoglobinurie paroxystique nocturne) <span class="B">B</span></td><td><b>Acquise</b></td><td>Urines porto du matin, <b>thromboses</b>, Coombs négatif. CD55 et CD59 absents</td></tr></table>
+<div class="box violet nb"><h3>Drépanocytose</h3>
+<b>AS</b> : porteur sain, hémogramme normal. <b>SS, SC, S-bêta-thalassémie</b> : malades, après 3 mois de vie.<br>
+Anémie de base <b>70 à 90 g/L</b>, très régénérative, <b>corps de Jolly</b> (rate détruite).<br>
+<b>Crise vaso-occlusive</b> : douleur osseuse. Déclenchée par froid, fièvre, déshydratation, hypoxie.<br>
+<span class="r">Graves</span> : <b>syndrome thoracique aigu</b>, AVC (accident vasculaire cérébral), priapisme, <b>séquestration splénique</b> de l'enfant, <b>infections</b> à germes encapsulés (première cause de décès chez l'enfant).</div>
+
+<h2 class="sec"><span class="n">7</span>Les urgences <span class="A">A</span></h2>
+<div class="grid3"><div class="box red"><h3>🩸 Hémorragie aiguë</h3>L'hémoglobine est <b>normale au début</b> : on perd du sang total.<br>Se fier à la clinique.</div><div class="box orange"><h3>⚡ Hémolyse aiguë</h3>Coombs, <b>schizocytes</b>, <b>paludisme</b>, G6PD.<br>Auto-immune : transfuser le moins possible, sans refuser si le pronostic vital est en jeu.</div><div class="box violet"><h3>💔 Terrain fragile</h3>Coronarien, insuffisant cardiaque : seuil de transfusion plus haut.</div></div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>Fer sérique seul</b> : inutile. La ferritine suffit.<br>
+<b>Microcytose + réticulocytes</b> : examen inutile.<br>
+<b>Microcytose sans anémie avec beaucoup de globules rouges</b> : thalassémie mineure, pas polyglobulie.<br>
+<b>Coombs positif</b> ne veut pas dire hémolyse : il faut aussi les signes biologiques.<br>
+<b>Saignement aigu</b> : les réticulocytes ne montent qu'après <b>3 à 5 jours</b>.<br>
+<b>Biermer</b> : les anticorps peuvent être négatifs.<br>
+<b>Nourrisson de moins de 3 mois</b> : des réticulocytes normaux n'éliminent pas une hémolyse. <span class="B">B</span></div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>AINS</b> anti-inflammatoires non stéroïdiens · <b>AVC</b> accident vasculaire cérébral · <b>CRP</b> protéine C réactive · <b>EMA</b> éosine-5-maléimide · <b>EPO</b> érythropoïétine · <b>G6PD</b> glucose-6-phosphate déshydrogénase · <b>HPN</b> hémoglobinurie paroxystique nocturne · <b>IgA / IgG / IgM</b> immunoglobulines · <b>LDH</b> lactate déshydrogénase · <b>PTT</b> purpura thrombotique thrombocytopénique · <b>SHU</b> syndrome hémolytique et urémique · <b>TSH</b> thyréostimuline · <b>VGM</b> volume globulaire moyen</div>
+<div class="src">Source : Collège d'Hématologie (SFH), 5<sup>e</sup> éd. 2024, item 213 · calculs biliaires, froid comme déclencheur : notions classiques ajoutées · Fiches D1 2026-2027</div>
+</main></body></html>
