@@ -7,7 +7,7 @@
   --bg:#f7f5f1; --paper:#fff; --ink:#27303f; --muted:#6c7587; --line:#e6e2da;
   --brand:#fff; --brand-ink:#27303f; --pen:#3b63d6; --pen-soft:#eaf0ff;
   --ok:#1f7a45; --ok-soft:#e1f3e8; --ko:#b42828; --ko-soft:#fbe6e4; --mid:#9a6400; --mid-soft:#fbefd8;
-  --gen:#7a3fb0; --anat:#a3541c; --phy:#0d7d82; --sem:#1d4ed8; --his:#2f6a1f; --pha:#b42828; --hem:#a3214f;
+  --gen:#7a3fb0; --anat:#a3541c; --phy:#0d7d82; --sem:#1d4ed8; --his:#2f6a1f; --pha:#b42828; --hem:#a3214f; --onc:#8a4b08; --loc:#0b6b57;
   --f-body:"Nunito","Source Sans 3",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"Nunito","Source Sans 3",ui-sans-serif,system-ui,sans-serif;
 }
@@ -15,12 +15,12 @@
   --bg:#0f141d; --paper:#171e2a; --ink:#e6eaf2; --muted:#98a3b7; --line:#2a3345;
   --brand:#171e2a; --brand-ink:#e6eaf2; --pen:#8aa6ff; --pen-soft:#1f2a4a;
   --ok:#5fcf8d; --ok-soft:#173326; --ko:#ff8a80; --ko-soft:#3a1d1d; --mid:#f0b65a; --mid-soft:#382b14;
-  --gen:#c39bf0; --anat:#f0a46a; --phy:#5fd0d4; --sem:#8aa6ff; --his:#8fd477; --pha:#ff8a80; --hem:#ff8fb3; color-scheme:dark}}
+  --gen:#c39bf0; --anat:#f0a46a; --phy:#5fd0d4; --sem:#8aa6ff; --his:#8fd477; --pha:#ff8a80; --hem:#ff8fb3; --onc:#f3b562; --loc:#63d3b8; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f141d; --paper:#171e2a; --ink:#e6eaf2; --muted:#98a3b7; --line:#2a3345;
   --brand:#171e2a; --brand-ink:#e6eaf2; --pen:#8aa6ff; --pen-soft:#1f2a4a;
   --ok:#5fcf8d; --ok-soft:#173326; --ko:#ff8a80; --ko-soft:#3a1d1d; --mid:#f0b65a; --mid-soft:#382b14;
-  --gen:#c39bf0; --anat:#f0a46a; --phy:#5fd0d4; --sem:#8aa6ff; --his:#8fd477; --pha:#ff8a80; --hem:#ff8fb3; color-scheme:dark}
+  --gen:#c39bf0; --anat:#f0a46a; --phy:#5fd0d4; --sem:#8aa6ff; --his:#8fd477; --pha:#ff8a80; --hem:#ff8fb3; --onc:#f3b562; --loc:#63d3b8; color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5}
@@ -171,8 +171,8 @@ body{background:var(--bg) url(assets/branche.svg) no-repeat right 62px/330px}
 <footer>Deux modes : <b>Entraînement</b> (correction après chaque validation) et <b>Examen</b> (chrono, tu valides et tu passes à la suite, correction seulement à la fin). Barème : 0 discordance = 1 pt, 1 = 0,5, 2 = 0,2, 3 et plus = 0. Au-delà de 5 propositions : bonnes réponses cochées / bonnes réponses attendues. Les questions isolées restent modifiables après validation ; dans un dossier progressif (DP) tu peux revenir sur une question validée mais plus changer ta réponse. Raccourcis : A à E pour cocher, Entrée pour valider, flèches gauche et droite pour naviguer. Les corrections fausses ou discutables sont signalées dans un encadré orange. Ta progression reste enregistrée dans ce navigateur.</footer>
 
 <script>
-const MAT={gen:"Génétique",anat:"Neuro-anatomie",phy:"Neurophysiologie",sem:"Sémiologie neuro",his:"Histo-embryo",pha:"Pharmacologie",hem:"Hématologie"};
-const GRP={g:"UE2 · Génétique",a:"UE8 · Neuro-anatomie",p:"UE8 · Neurophysiologie",s:"UE8 · Sémiologie",h:"UE8 · Histo-embryo et organes des sens",m:"UE8 · Pharmacologie",b:"UE11.1 · Hématologie"};
+const MAT={gen:"Génétique",anat:"Neuro-anatomie",phy:"Neurophysiologie",sem:"Sémiologie neuro",his:"Histo-embryo",pha:"Pharmacologie",hem:"Hématologie",onc:"Cancérologie",loc:"Appareil locomoteur"};
+const GRP={g:"UE2 · Génétique",a:"UE8 · Neuro-anatomie",p:"UE8 · Neurophysiologie",s:"UE8 · Sémiologie",h:"UE8 · Histo-embryo et organes des sens",m:"UE8 · Pharmacologie",b:"UE11.1 · Hématologie",o:"UE11.2 · Cancérologie",l:"UE4 · Appareil locomoteur"};
 const inEp=q=>UI.ep==="all"||(UI.ep[0]==="*"?q.ep[0]===UI.ep[1]:q.ep===UI.ep);
 const okEp=v=>v==="all"||(v[0]==="*"?EP.some(e=>e.id[0]===v[1]):EP.some(e=>e.id===v));
 let EP=[],ALL=[],BY={},L=[],cur=0,S={},E=null,V="q",endAsk=false;

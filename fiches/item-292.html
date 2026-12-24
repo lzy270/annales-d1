@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Item 292 · Diagnostic et stades des cancers</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-292.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#o1">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Item 292 · Diagnostic et stades des cancers</h1>
+<div class="sub">Signes d'appel · urgences · syndromes paranéoplasiques · biopsie · marqueurs · TNM · bilan d'extension · état général</div></div>
+<div class="ref">UE 11.2<br>Cours 1 et 2<br>item 292</div></header>
+<div class="legend"><span class="A">A</span> rang A &nbsp; <span class="B">B</span> rang B &nbsp;·&nbsp; TNM = tumeur, ganglions (nodes), métastases &nbsp;·&nbsp; Liens : 294 (traitements) · 295 (annonce) · 301 (côlon) · 309 (poumon) · 312 (sein)</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li><span class="r">Pas de biopsie, pas de cancer.</span> L'imagerie montre une masse, seule l'<b>histologie</b> affirme.</li>
+<li>Neuf cancers sur dix sont des <b>carcinomes</b>. Les <b>sarcomes</b> (tissu de soutien) sont rares.</li>
+<li>Tant que la <b>membrane basale</b> est intacte, c'est <b>in situ</b> : guérison dans presque tous les cas.</li>
+<li>Amaigrissement, fatigue, anorexie : les <b>chiffrer</b> et les <b>dater</b>.</li>
+<li><b>Marqueurs</b> : surtout pour le <b>suivi</b>. <span class="r">Ils n'affirment pas un cancer.</span></li>
+<li><b>TNM</b> = une photo de la maladie. <b>c</b> avant chirurgie, <b>p</b> sur la pièce opératoire, <b>y</b> après traitement.</li>
+<li>Bilan d'extension : la base est le <b>scanner injecté</b> thorax-abdomen-pelvis.</li>
+<li>Urgences à reconnaître : <b>compression médullaire</b>, <b>hypertension intracrânienne</b>, <b>syndrome cave</b>, <b>hypercalcémie</b>, <b>occlusion</b>.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>De la cellule au cancer <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="176" viewBox="0 0 690 176" font-family="DejaVu Sans" font-size="10">
+<path d="M10 104H470" stroke="#0f766e" stroke-width="5"/><path d="M500 104H545M600 104H680" stroke="#0f766e" stroke-width="5"/><text x="12" y="124" fill="#0f766e" font-weight="bold">membrane basale</text>
+<g fill="#bfdbfe" stroke="#1d4ed8"><rect x="14" y="76" width="22" height="25" rx="5"/><rect x="38" y="76" width="22" height="25" rx="5"/><rect x="62" y="76" width="22" height="25" rx="5"/><rect x="86" y="76" width="22" height="25" rx="5"/></g>
+<g fill="#fde68a" stroke="#b45309"><rect x="172" y="76" width="22" height="25" rx="5"/><rect x="196" y="76" width="22" height="25" rx="5"/><rect x="220" y="76" width="22" height="25" rx="5"/><rect x="180" y="50" width="24" height="24" rx="5"/><rect x="208" y="52" width="22" height="22" rx="5"/></g>
+<g fill="#fdba74" stroke="#c2410c"><rect x="330" y="74" width="26" height="27" rx="8"/><rect x="358" y="77" width="20" height="24" rx="7"/><rect x="380" y="72" width="28" height="29" rx="9"/><rect x="336" y="46" width="28" height="26" rx="9"/><rect x="367" y="50" width="22" height="22" rx="8"/><rect x="391" y="44" width="24" height="26" rx="9"/><rect x="352" y="24" width="26" height="22" rx="8"/></g>
+<g fill="#fca5a5" stroke="#b91c1c"><circle cx="520" cy="88" r="14"/><circle cx="546" cy="78" r="16"/><circle cx="575" cy="86" r="16"/><circle cx="560" cy="110" r="14"/><circle cx="584" cy="122" r="12"/><circle cx="552" cy="134" r="11"/><circle cx="535" cy="56" r="13"/><circle cx="565" cy="54" r="14"/></g><path d="M620 134q30 14 62 4" stroke="#dc2626" stroke-width="13" stroke-linecap="round" opacity=".35"/><circle cx="640" cy="139" r="5" fill="#b91c1c"/><circle cx="660" cy="141" r="5" fill="#b91c1c"/>
+<g text-anchor="middle" font-weight="bold"><text x="62" y="152">Normal</text><text x="212" y="152" fill="#b45309">Dysplasie</text><text x="372" y="152" fill="#c2410c">Carcinome in situ</text><text x="575" y="162" fill="#b91c1c">Infiltrant : lymphe et sang</text></g><g text-anchor="middle" fill="#64748b"><text x="372" y="167">presque toujours guéri</text><text x="600" y="174"></text></g></svg></div>
+<div class="grid2"><div class="box violet"><h3>Pourquoi ça dérape</h3><b>Oncogènes</b> = l'accélérateur, coincé à fond.<br><b>Anti-oncogènes</b> = les freins, cassés.<br><b>Immunité</b> qui ne voit plus la tumeur.<br>Puis infiltration et métastases.</div>
+<div class="box orange"><h3>Les terrains à chercher</h3><b>Famille</b> (environ 5 à 10 %) : plusieurs proches, âge jeune, sein-ovaire, côlon<br><b>Tabac</b> en paquets-années, <b>alcool</b><br><b>Travail</b> : amiante, benzène, hydrocarbures, soleil<br><b>Maladies</b> : Crohn, rectocolite hémorragique, cirrhose<br><b>Virus</b> : papillomavirus, hépatites B et C<br>Antécédent de cancer, obésité, hormones</div></div>
+
+<h2 class="sec"><span class="n">2</span>Quand y penser <span class="A">A</span></h2>
+<div class="grid3"><div class="box blue"><h3>① La masse</h3>Boule <b>dure, indolore, fixée</b><br>Ganglion dur<br>Obstacle : ictère, occlusion, rein<br>Douleur qui <b>persiste et augmente</b><br><b>Saignement</b> anormal</div>
+<div class="box orange"><h3>② L'état général</h3>Fatigue, amaigrissement, anorexie<br><b>Fièvre</b> prolongée<br>CRP (protéine C réactive) haute, <b>albumine basse</b>, anémie</div>
+<div class="box violet"><h3>③ Paranéoplasique</h3>À distance, <b>sans métastase</b><br>Hormones ou auto-immunité<br>Peut <b>précéder</b> le diagnostic</div></div>
+<table><tr><th>Signe</th><th>Cancer à chercher</th></tr>
+<tr><td><b>Ictère nu</b> + amaigrissement, <b>diabète récent</b> chez un sujet mince</td><td><b>Pancréas</b></td></tr>
+<tr><td><b>Dysphagie</b> qui progresse</td><td>Œsophage</td></tr>
+<tr><td><b>Anémie par carence en fer</b>, rectorragie, transit modifié après 50 ans</td><td>Côlon, rectum</td></tr>
+<tr><td><b>Dysphonie</b> durable, hémoptysie, toux modifiée chez le fumeur</td><td>Larynx, <b>poumon</b></td></tr>
+<tr><td><b>Métrorragie après la ménopause</b></td><td>Endomètre, col</td></tr>
+<tr><td><b>Ascite</b> chez une femme sans cirrhose</td><td><b>Ovaire</b></td></tr>
+<tr><td><b>Phlébite sans cause</b> après 50 ans</td><td>Pancréas, estomac, poumon…</td></tr>
+<tr><td><b>Ganglion sus-claviculaire gauche</b> (Troisier)</td><td>Abdomen, pelvis</td></tr></table>
+<div class="box violet nb"><h3>Syndromes paranéoplasiques à connaître</h3>
+<b>Endocriniens</b> : <b>SIADH</b> (sécrétion inappropriée d'hormone antidiurétique : sodium bas) et <b>syndrome de Cushing</b> → <b>poumon à petites cellules</b>. <b>Hypercalcémie</b> par PTHrp (peptide apparenté à la parathormone) → épidermoïde.<br>
+<b>Neurologiques</b> : Lambert-Eaton, neuropathie sensitive, encéphalite limbique.<br>
+<b>Os et peau</b> : <b>hippocratisme digital</b> récent, ostéoarthropathie de Pierre-Marie, <b>dermatomyosite</b>.<br>
+<b>Sang</b> : thromboses à répétition (Trousseau), polyglobulie (rein). <b>Rein</b> : glomérulonéphrite extramembraneuse.</div>
+
+<h2 class="sec"><span class="n">3</span>Les urgences <span class="A">A</span></h2>
+<div class="box red nb">
+<b>Compression médullaire</b> : douleur du dos, faiblesse, troubles sphinctériens → <b>IRM (imagerie par résonance magnétique) de tout le rachis</b>, corticoïdes, avis chirurgie ou radiothérapie.<br>
+<b>Hypertension intracrânienne</b> : maux de tête du matin, vomissements → imagerie, <b>corticoïdes</b>.<br>
+<b>Syndrome cave supérieur</b> : œdème en pèlerine, circulation collatérale.<br>
+<b>Hypercalcémie</b> : confusion, soif, constipation → hydrater, bisphosphonate.<br>
+<b>Neutropénie fébrile</b> · <b>embolie pulmonaire</b> · <b>occlusion, péritonite</b> · <b>rein bouché</b>.</div>
+
+<h2 class="sec"><span class="n">4</span>Prouver <span class="A">A</span></h2>
+<div class="grid2"><div class="box green"><h3>La biopsie</h3>Le prélèvement donne : <b>organe d'origine</b>, <b>type</b>, <b>grade</b>, <b>cibles</b> du traitement.<br><br>On prend le site le plus <b>accessible</b> et le plus <b>informatif</b> : primitif ou métastase.<br><br><b>Immunohistochimie</b> : des anticorps cherchent des <b>protéines</b> (récepteurs hormonaux, HER2, TTF1).<br><br>L'<b>ADN tumoral circulant</b> (« biopsie liquide ») se développe, sans remplacer la biopsie.</div>
+<div class="box blue"><h3>Les marqueurs</h3><b>PSA</b> (antigène spécifique de la prostate) : prostate<br><b>AFP</b> (alpha-fœtoprotéine) : <b>foie</b>, tumeurs germinales<br><b>bêta-hCG</b> (hormone chorionique) : <b>tumeurs germinales</b><br><b>ACE</b> (antigène carcino-embryonnaire) : côlon<br><b>CA 15-3</b> : sein<br><b>CA 125</b> : <b>ovaire</b><br><b>CA 19-9</b> : <b>pancréas</b> (monte aussi dans toute cholestase)<br><b>SCC</b> : col de l'utérus, épidermoïde<br><b>Thyroglobuline, calcitonine</b> : thyroïde</div></div>
+
+<h2 class="sec"><span class="n">5</span>Mesurer l'extension <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="172" viewBox="0 0 690 172" font-family="DejaVu Sans" font-size="10">
+<rect x="5" y="5" width="220" height="162" rx="12" fill="#eff6ff" stroke="#2563eb"/><text x="115" y="26" text-anchor="middle" font-weight="bold" font-size="13" fill="#1d4ed8">T : la tumeur</text><g fill="#60a5fa" stroke="#1d4ed8"><circle cx="38" cy="66" r="7"/><circle cx="72" cy="66" r="11"/><circle cx="116" cy="66" r="16"/><path d="M152 46l14-8 10 10 16-6 4 16 12 8-10 12 2 14-16-2-10 10-10-12-16 2 2-14-10-10z"/></g><g text-anchor="middle"><text x="38" y="102">T1</text><text x="72" y="102">T2</text><text x="116" y="102">T3</text><text x="178" y="112">T4</text></g><text x="115" y="134" text-anchor="middle">Taille ou profondeur,</text><text x="115" y="150" text-anchor="middle">T4 : organes voisins</text>
+<rect x="235" y="5" width="220" height="162" rx="12" fill="#f5f3ff" stroke="#7c3aed"/><text x="345" y="26" text-anchor="middle" font-weight="bold" font-size="13" fill="#6d28d9">N : les ganglions</text><path d="M262 70h166" stroke="#c4b5fd" stroke-width="4"/><g fill="#7c3aed"><circle cx="285" cy="70" r="10"/><circle cx="330" cy="70" r="10"/></g><g fill="#fff" stroke="#7c3aed" stroke-width="2"><circle cx="375" cy="70" r="10"/><circle cx="415" cy="70" r="10"/></g><text x="345" y="106" text-anchor="middle"><tspan font-weight="bold">N0</tspan> : aucun</text><text x="345" y="126" text-anchor="middle"><tspan font-weight="bold">N1 à N3</tspan> : de plus en plus</text><text x="345" y="146" text-anchor="middle">nombreux ou éloignés</text>
+<rect x="465" y="5" width="220" height="162" rx="12" fill="#fef2f2" stroke="#dc2626"/><text x="575" y="26" text-anchor="middle" font-weight="bold" font-size="13" fill="#b91c1c">M : les métastases</text><path d="M500 50q36-16 74 0q10 22-22 28q-44 14-52-28z" fill="#b45309" opacity=".6"/><g fill="#dc2626"><circle cx="522" cy="60" r="5"/><circle cx="546" cy="66" r="6"/></g><path d="M612 44q12-6 16 4q8-6 12 4l-8 34q-12 6-16-2z" fill="#e5e7eb" stroke="#6b7280"/><circle cx="624" cy="66" r="5" fill="#dc2626"/><text x="575" y="110" text-anchor="middle"><tspan font-weight="bold">M0</tspan> : aucune · <tspan font-weight="bold">M1</tspan> : oui</text><text x="575" y="130" text-anchor="middle">Os : <tspan font-weight="bold">sein, prostate, poumon,</tspan></text><text x="575" y="146" text-anchor="middle"><tspan font-weight="bold">rein, thyroïde</tspan></text></svg></div>
+<table><tr><th>Lettre</th><th>Ce que ça veut dire</th></tr>
+<tr><td><b>c</b></td><td>Clinique et imagerie, <b>avant</b> traitement</td></tr>
+<tr><td><b>p</b></td><td>Sur la <b>pièce opératoire</b></td></tr>
+<tr><td><b>y</b></td><td>Après un traitement <b>néoadjuvant</b> (donné avant l'opération)</td></tr>
+<tr><td><b>u</b></td><td>Par échographie ou écho-endoscopie</td></tr>
+<tr><td><b>x</b></td><td>Non évalué</td></tr>
+<tr><td><b>R</b></td><td>Ce qui reste : <b>R0</b> rien · <b>R1</b> microscopique · <b>R2</b> visible</td></tr></table>
+<div class="grid2"><div class="box green"><h3>Quel examen ?</h3><b>Scanner injecté</b> thorax-abdomen-pelvis : la base<br><b>TEP au FDG</b> (tomographie par émission de positons, au sucre marqué) : métabolisme. Fixe aussi l'<b>infection</b><br><b>IRM</b> : foie, <b>cerveau</b>, <b>moelle</b>, rectum, prostate<br><b>Scintigraphie osseuse</b> : tout le squelette<br><br><span class="o">Tumeur minuscule : souvent aucun bilan.</span></div>
+<div class="box orange"><h3>L'état général : score OMS</h3><b>0</b> : normal<br><b>1</b> : fatigué, <b>peut travailler</b><br><b>2</b> : autonome, ne travaille plus, au lit <b>moins de 50 %</b> du jour<br><b>3</b> : au lit <b>plus de 50 %</b> du jour<br><b>4</b> : grabataire<br><br>Âgé : compter l'<b>âge physiologique</b>, évaluation oncogériatrique.<br>OMS = Organisation mondiale de la santé</div></div>
+<div class="box violet nb"><b>Pronostique ou prédictif ?</b><br><b>Pronostique</b> : dit comment la maladie va évoluer. Exemple : le <b>stade</b>, le grade.<br><b>Prédictif</b> : dit si un <b>traitement</b> va marcher. Exemple : HER2 et trastuzumab.</div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>Scanner évocateur sans biopsie</b> : on n'a <span class="r">pas</span> le diagnostic.<br>
+<b>Hypercalcémie</b> : métastases osseuses <b>ou</b> paranéoplasique, ce n'est pas pareil.<br>
+<b>TEP qui fixe</b> : une tuberculose ou une sarcoïdose fixent aussi.<br>
+<b>Cerveau et vessie</b> : non interprétables au FDG.<br>
+<b>pTNM</b> : c'est après l'opération, jamais avant.<br>
+<b>Suspicion d'occlusion</b> : scanner, pas de coloscopie.<br>
+<b>CA 19-9 haut avec ictère</b> : ne prouve rien tant que la bile est bloquée.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>ACE</b> antigène carcino-embryonnaire · <b>ADN</b> acide désoxyribonucléique · <b>AFP</b> alpha-fœtoprotéine · <b>CA</b> antigène carbohydrate · <b>CRP</b> protéine C réactive · <b>FDG</b> fluorodésoxyglucose · <b>HER2</b> récepteur du facteur de croissance épidermique humain 2 · <b>IRM</b> imagerie par résonance magnétique · <b>OMS</b> Organisation mondiale de la santé · <b>PSA</b> antigène spécifique de la prostate · <b>PTHrp</b> peptide apparenté à la parathormone · <b>SCC</b> antigène du carcinome épidermoïde · <b>SIADH</b> sécrétion inappropriée d'hormone antidiurétique · <b>TEP</b> tomographie par émission de positons · <b>TTF1</b> facteur de transcription thyroïdien 1</div>
+<div class="src">Source : cours 1 et 2 d'oncologie, UE 11.2, D1 2025-2026 · complété par les notions classiques de l'item 292 · Fiches D1 2026-2027</div>
+</main></body></html>

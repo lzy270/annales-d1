@@ -10,13 +10,13 @@ Deux modes : **Entraînement** (correction après chaque validation) et **Examen
 Chapitres :
 
 - **T1** : UE2 génétique, UE8 neuro (anatomie, physiologie, sémiologie, histo-embryo, pharmaco)
-- **T2** : UE11.1 hématologie (127 questions, de 2023 à 2025)
+- **T2** : UE11.1 hématologie (127 questions, de 2023 à 2025), UE11.2 cancérologie (98 questions, de 2023 à 2025)
 
 ## Pages
 
 - `index.html` : accueil (bureau des enquêtes)
 - `annales.html` : annales interactives
-- `fiches/` : fiches d'hématologie, en page web et en PDF
+- `fiches/` : fiches d'hématologie et de cancérologie, en page web et en PDF
 
 ## Neuro 3D
 Cerveau 3D interactif (anatomie, vascularisation, voies, nerfs crâniens, LCS, quiz) : `neuro3d/index.html`. Version hors ligne : `neuro3d/Neuro3D_hors_ligne.html`.
