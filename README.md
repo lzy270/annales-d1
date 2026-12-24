@@ -7,7 +7,10 @@ Deux modes : **Entraînement** (correction après chaque validation) et **Examen
 - **En ligne** : https://lzy270.github.io/annales-d1/
 - **Hors ligne** : télécharge `Annales_D1_hors_ligne.html` et ouvre-le dans ton navigateur (un seul fichier, images incluses).
 
-Chapitres : UE2 génétique, UE8 neuro (anatomie, physiologie, sémiologie, histo-embryo, pharmaco).
+Chapitres :
+
+- **T1** : UE2 génétique, UE8 neuro (anatomie, physiologie, sémiologie, histo-embryo, pharmaco)
+- **T2** : UE11.1 hématologie (127 questions, de 2023 à 2025)
 
 ## Neuro 3D
 Cerveau 3D interactif (anatomie, vascularisation, voies, nerfs crâniens, LCS, quiz) : `neuro3d/index.html`. Version hors ligne : `neuro3d/Neuro3D_hors_ligne.html`.
