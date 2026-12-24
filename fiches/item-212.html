@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Item 212 · Hémogramme</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-212.pdf" download>Télécharger le PDF</a><a class="go" href="../annales.html#b1">Faire les annales</a></nav><main class="fiche"><header class="top"><div><h1>Item 212 · Hémogramme</h1>
+<div class="sub">Quand le demander · valeurs normales · les anomalies lignée par lignée · ce qui est urgent · frottis, réticulocytes, myélogramme</div></div>
+<div class="ref">Collège SFH<br>5<sup>e</sup> éd. 2024<br>item 212</div></header>
+<div class="legend"><span class="A">A</span> rang A &nbsp; <span class="B">B</span> rang B &nbsp;·&nbsp; NFS = numération-formule sanguine &nbsp;·&nbsp; Liens : 213 (anémie) · 214 (thrombopénie) · 296 (agranulocytose) · 217 · 218 · 317</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li>On lit toujours en <b>valeur absolue</b> (G/L), <span class="r">jamais en pourcentage</span>.</li>
+<li>Regarder les <b>3 lignées</b> : une seule touchée, ou plusieurs ? Plusieurs = penser à la <b>moelle</b>.</li>
+<li>Les <b>réticulocytes</b> ne sont <b>pas</b> dans la NFS : il faut les prescrire. Seuil <b>120 G/L</b>.</li>
+<li>Urgences : hémoglobine <b>&lt; 60 g/L</b> ou mal tolérée, neutrophiles <b>&lt; 0,5 G/L</b>, plaquettes <b>&lt; 20 G/L</b>, hématocrite <b>&gt; 60 %</b>, <b>blastes &gt; 20 G/L</b>.</li>
+<li>Thrombopénie inattendue → chercher des <b>amas</b> au frottis et refaire sur <b>tube citraté</b>.</li>
+<li>Lymphocytes hauts chez l'adulte depuis plus de <b>6 à 8 semaines</b> → <b>immunophénotypage</b>.</li>
+<li>Prélever <b>avant</b> de traiter : fer, vitamines, transfusion brouillent tout.</li>
+<li>Pas besoin d'être à jeun. Tube <b>EDTA</b> (acide éthylène diamine tétra-acétique).</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Quand le demander <span class="A">A</span></h2>
+<div class="grid2"><div class="box blue"><h3>Indications</h3><ul><li><b>Une lignée baisse</b> : pâleur, dyspnée, saignement, infection grave ou qui revient.</li><li><b>Une lignée monte</b> : érythrose, prurit à l'eau, thrombose.</li><li><b>Masse</b> : ganglions, grosse rate.</li><li><b>État général</b> : fatigue, amaigrissement, fièvre longue, douleurs osseuses.</li><li><b>Contrôle</b> : grossesse, ictère, avant une opération, suivi d'un traitement.</li></ul></div>
+<div class="box red"><h3>🚨 En urgence</h3><ul><li><b>Choc</b>, pâleur intense.</li><li><b>Angine ulcéro-nécrotique</b> ou qui résiste aux antibiotiques.</li><li><b>Fièvre élevée après un médicament</b>, surtout une chimiothérapie.</li><li>Fièvre qui résiste aux antibiotiques.</li><li><b>Purpura</b> fébrile ou qui s'étend.</li><li><b>Bulles</b> dans la bouche, hémorragie au fond d'œil.</li></ul></div></div>
+
+<h2 class="sec"><span class="n">2</span>Les valeurs normales <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="246" viewBox="0 0 690 246" font-family="DejaVu Sans" font-size="10">
+<rect x="5" y="5" width="220" height="236" rx="14" fill="#fef2f2" stroke="#dc2626"/><text x="115" y="26" text-anchor="middle" font-weight="bold" font-size="12" fill="#b91c1c">GLOBULES ROUGES</text>
+<g fill="#ef4444"><ellipse cx="72" cy="50" rx="18" ry="13"/><ellipse cx="115" cy="50" rx="18" ry="13"/><ellipse cx="158" cy="50" rx="18" ry="13"/></g><g fill="#fecaca"><ellipse cx="72" cy="50" rx="8" ry="5"/><ellipse cx="115" cy="50" rx="8" ry="5"/><ellipse cx="158" cy="50" rx="8" ry="5"/></g>
+<text x="18" y="86" font-weight="bold">Hémoglobine</text><text x="18" y="101">homme 130-180 g/L</text><text x="18" y="116">femme 120-160 g/L</text><text x="18" y="131">nouveau-né 140-230 g/L</text><text x="18" y="154"><tspan font-weight="bold">Volume globulaire</tspan> : 80-100 fL</text><text x="18" y="174"><tspan font-weight="bold">CCMH</tspan> : 320-360 g/L</text><text x="18" y="194"><tspan font-weight="bold">TCMH</tspan> : 27-32 pg</text><text x="18" y="214"><tspan font-weight="bold">Réticulocytes</tspan> : 20-100 G/L</text><text x="18" y="229" fill="#64748b">(à prescrire en plus)</text>
+<rect x="235" y="5" width="220" height="236" rx="14" fill="#eff6ff" stroke="#2563eb"/><text x="345" y="26" text-anchor="middle" font-weight="bold" font-size="12" fill="#1d4ed8">GLOBULES BLANCS : 4-10 G/L</text>
+<g stroke="#1e3a8a"><circle cx="262" cy="58" r="13" fill="#fbcfe8"/><circle cx="262" cy="92" r="13" fill="#e0f2fe"/><circle cx="262" cy="126" r="13" fill="#e2e8f0"/><circle cx="262" cy="160" r="13" fill="#fdba74"/><circle cx="262" cy="194" r="13" fill="#c4b5fd"/></g>
+<g fill="#4c1d95"><circle cx="257" cy="55" r="4"/><circle cx="264" cy="53" r="4"/><circle cx="266" cy="61" r="4"/><circle cx="262" cy="92" r="10"/><path d="M253 122q9-9 17 1q3 9-6 10q0-6-11-11z"/><circle cx="257" cy="160" r="4.5"/><circle cx="267" cy="160" r="4.5"/></g><g fill="#312e81"><circle cx="257" cy="190" r="2.5"/><circle cx="264" cy="188" r="2.5"/><circle cx="268" cy="195" r="2.5"/><circle cx="260" cy="199" r="2.5"/><circle cx="265" cy="202" r="2.5"/></g>
+<text x="284" y="62"><tspan font-weight="bold">Neutrophiles</tspan> 1,5-7</text><text x="284" y="96"><tspan font-weight="bold">Lymphocytes</tspan> 1,5-4</text><text x="284" y="130"><tspan font-weight="bold">Monocytes</tspan> 0,1-1</text><text x="284" y="164"><tspan font-weight="bold">Éosinophiles</tspan> 0,05-0,5</text><text x="284" y="198"><tspan font-weight="bold">Basophiles</tspan> 0,01-0,05</text><text x="345" y="229" text-anchor="middle" fill="#64748b">tout en G/L</text>
+<rect x="465" y="5" width="220" height="236" rx="14" fill="#fffbeb" stroke="#d97706"/><text x="575" y="26" text-anchor="middle" font-weight="bold" font-size="12" fill="#b45309">PLAQUETTES : 150-450 G/L</text>
+<g fill="#f59e0b"><circle cx="520" cy="48" r="5"/><circle cx="540" cy="56" r="5"/><circle cx="560" cy="46" r="5"/><circle cx="580" cy="56" r="5"/><circle cx="602" cy="47" r="5"/><circle cx="624" cy="55" r="5"/></g>
+<rect x="480" y="78" width="190" height="24" fill="#fde68a"/><text x="575" y="94" text-anchor="middle">&gt; 450 : thrombocytose</text><rect x="480" y="102" width="190" height="24" fill="#dcfce7"/><text x="575" y="118" text-anchor="middle">150-450 : normal</text><rect x="480" y="126" width="190" height="24" fill="#fef3c7"/><text x="575" y="142" text-anchor="middle">50-150 : saigne peu</text><rect x="480" y="150" width="190" height="24" fill="#fed7aa"/><text x="575" y="166" text-anchor="middle">20-50 : prudence, gestes</text><rect x="480" y="174" width="190" height="24" fill="#fecaca"/><text x="575" y="190" text-anchor="middle" font-weight="bold" fill="#991b1b">&lt; 20 : urgence</text><text x="575" y="224" text-anchor="middle" fill="#64748b">même s'il n'y a pas de saignement</text></svg>
+<div class="cap">CCMH = concentration corpusculaire moyenne en hémoglobine (la couleur) · TCMH = teneur corpusculaire moyenne en hémoglobine</div></div>
+<div class="box teal nb"><h3>Et chez l'enfant ? <span class="B">B</span></h3>
+<b>Hémoglobine</b> : haute à la naissance, <b>au plus bas vers 3 mois</b>, puis 110 à 140 g/L jusqu'à 6 ans. Valeur adulte vers 12 ans.<br>
+<b>Volume globulaire</b> : 100 à 120 fL à la naissance, puis <b>plus petit que l'adulte</b>. Microcytose sous 70 fL avant 2 ans, sous 75 fL de 2 à 6 ans.<br>
+<b>Lymphocytes</b> : physiologiquement hauts, 2 à 10 G/L de 1 à 4 ans.<br>
+<b>Première semaine</b> : une petite myélémie et quelques érythroblastes sont normaux.</div>
+
+<h2 class="sec"><span class="n">3</span>Globules rouges et plaquettes <span class="A">A</span></h2>
+<div class="grid2"><div class="box red"><h3>Globules rouges</h3><b>Trop bas</b> : décrire dans l'ordre<br>① la profondeur, ② la <b>taille</b>, ③ la <b>couleur</b>, ④ les <b>réticulocytes</b>, ⑤ les autres lignées, ⑥ le frottis.<br><br><b>Micro</b> → fer, inflammation, thalassémie<br><b>Macro</b> → alcool, B12, folates, syndrome myélodysplasique, médicaments, thyroïde<br><br><b>Trop haut</b> : on juge sur l'hémoglobine et l'hématocrite, <b>pas</b> sur le nombre de globules rouges.</div>
+<div class="box orange"><h3>Plaquettes</h3><b>Trop basses</b> : d'abord éliminer la <b>fausse thrombopénie</b>.<br>L'EDTA colle les plaquettes entre elles chez 1 patient sur 5 000. L'automate ne compte plus les amas.<br><br><b>Trop hautes</b> : le plus souvent <b>réactionnel</b>, en général sous 800 G/L.<br>→ carence en fer, inflammation, chirurgie, rate enlevée.<br>Sinon : syndrome myéloprolifératif.</div></div>
+<div class="box grey nb"><b>Fausse anémie</b> (sang dilué) : grossesse, pic monoclonal, insuffisance cardiaque, grosse rate.<br><b>Fausse polyglobulie</b> (sang concentré) : déshydratation, diurétiques. Elle peut aussi cacher une anémie.<br><b>Hémorragie aiguë</b> : l'hémoglobine est <b>normale au début</b>.</div>
+
+<h2 class="sec"><span class="n">4</span>Globules blancs <span class="A">A</span></h2>
+<table><tr><th style="width:21%">Anomalie</th><th>Seuil adulte</th><th>À quoi penser</th></tr>
+<tr><td><b>Neutrophiles ↑</b></td><td>&gt; 7 G/L</td><td><b>Infection bactérienne</b>, <b>tabac</b>, corticoïdes, inflammation, nécrose (infarctus), cancer, grossesse, effort.<br>Hémopathie très rare si c'est isolé</td></tr>
+<tr><td><b>Neutrophiles ↓</b></td><td>&lt; 1,5 G/L<br><b class="r">&lt; 0,5 : grave</b></td><td><b>Médicament</b>, <b>virus</b>, grosse rate, typhoïde, hémopathie.<br>Physiologique jusqu'à 1 G/L chez certaines personnes d'origine africaine</td></tr>
+<tr><td><b>Myélémie</b></td><td>&gt; 2 %</td><td><b>Passagère</b> : infection grave, hémolyse, reprise de la moelle, facteur de croissance.<br><b>Durable</b> : leucémie myéloïde chronique, myélofibrose, métastases de la moelle</td></tr>
+<tr><td><b>Lymphocytes ↑</b></td><td>&gt; 4 G/L</td><td><b>Enfant</b> : coqueluche, virus. <b>Ado</b> : syndrome mononucléosique.<br><b>Adulte, durable</b> : <b>leucémie lymphoïde chronique</b></td></tr>
+<tr><td><b>Lymphocytes ↓</b></td><td>&lt; 1,5 G/L<br>explorer si &lt; 1</td><td>Virus dont le <b>VIH</b> (virus de l'immunodéficience humaine), lymphome, cancer, <b>corticoïdes</b>, lupus, insuffisance rénale</td></tr>
+<tr><td><b>Éosinophiles ↑</b></td><td>&gt; 0,5 G/L</td><td><b>Allergie, parasites</b>, médicaments</td></tr>
+<tr><td><b>Monocytes ↑</b></td><td>&gt; 1 G/L</td><td><b>Passagère</b> : tuberculose, endocardite, paludisme, sortie d'agranulocytose.<br><b>Durable, sujet âgé</b> : <b>leucémie myélomonocytaire chronique</b></td></tr>
+<tr><td><b>Basophiles ↑</b></td><td>&gt; 0,1 G/L</td><td>Allergie (modérée), <b>syndrome myéloprolifératif</b> (nette)</td></tr></table>
+<div class="box violet nb"><h3>Le mot juste</h3><b>Myélémie</b> = jeunes granuleux dans le sang (métamyélocytes, myélocytes).<br><b>Érythroblastose</b> = jeunes rouges à noyau dans le sang.<br><b>Érythromyélémie</b> = les deux ensemble → <b>myélofibrose ou métastases de la moelle</b>.<br><b>« Inversion de formule »</b> : terme à bannir, il ne veut rien dire.</div>
+
+<h2 class="sec"><span class="n">5</span>Les examens d'après <span class="A">A</span></h2>
+<div class="grid3"><div class="box blue"><h3>🔬 Frottis</h3>Sang étalé, coloré au MGG (May-Grünwald-Giemsa).<br>Voir : <b>blastes</b>, <b>schizocytes</b>, amas de plaquettes, drépanocytes, <b>paludisme</b>.</div><div class="box violet"><h3>🦴 Myélogramme</h3>Plusieurs lignées basses, blastes, thrombopénie inexpliquée, anémie arégénérative sans cause simple.</div><div class="box green"><h3>🧪 Immunophénotypage</h3>Sur le <b>sang</b>. Lymphocytose durable de l'adulte : les cellules viennent-elles d'un seul clone ?</div></div>
+<div class="box red nb"><b>Plaquettes &lt; 50 G/L, on évite ou on encadre</b> : injection intramusculaire, ponction lombaire, pleurale ou péricardique, biopsie à travers la peau, chirurgie et <b>avulsion dentaire</b>, sports à chocs.</div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>« Neutrophiles 40 %, lymphocytes 50 % »</b> : ne rien conclure sans les valeurs absolues.<br>
+<b>Pas de polynucléose malgré l'infection</b> : typhoïde, brucellose, tuberculose, virus.<br>
+<b>Corticoïdes</b> : neutrophiles <b>hauts</b>, lymphocytes et éosinophiles <b>bas</b>.<br>
+<b>Réticulocytes</b> : il faut 2 à 3 jours pour les voir monter.<br>
+<b>Beaucoup de réticulocytes</b> = volume globulaire qui monte, car ils sont plus gros.<br>
+<b>Thrombocytose &gt; 1 500 G/L</b> : risque de saignement, pas seulement de thrombose.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>CCMH</b> concentration corpusculaire moyenne en hémoglobine · <b>EDTA</b> acide éthylène diamine tétra-acétique · <b>MGG</b> May-Grünwald-Giemsa · <b>NFS</b> numération-formule sanguine · <b>TCMH</b> teneur corpusculaire moyenne en hémoglobine · <b>VIH</b> virus de l'immunodéficience humaine</div>
+<div class="src">Source : Collège d'Hématologie (SFH), 5<sup>e</sup> éd. 2024, item 212 · effet des corticoïdes sur les éosinophiles : notion classique ajoutée · Fiches D1 2026-2027</div>
+</main></body></html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Item 329 · Transfusion</title><style>@font-face{font-family:"Titre";font-weight:800;font-display:swap;src:url(../assets/titre-800.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:500;font-display:swap;src:url(../assets/texte-500.woff2) format("woff2")}@font-face{font-family:"Texte";font-weight:700;font-display:swap;src:url(../assets/texte-700.woff2) format("woff2")}
+.fiche *{box-sizing:border-box}
+.fiche { font-family: "Texte","DejaVu Sans",Verdana,sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1e293b; margin: 0; }
+.fiche b, .fiche strong { color: #0f172a; }
+.r { color: #c81e1e; font-weight: bold; }
+.o { color: #c2410c; font-weight: bold; }
+.bl { color: #1d4ed8; font-weight: bold; }
+.g { color: #15803d; font-weight: bold; }
+.ab { color: #64748b; font-size: 8.6pt; }
+header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
+header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
+header.top .sub { font-size: 8.8pt; opacity: .92; }
+header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+.A { background: #dc2626; } .B { background: #f59e0b; }
+.must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
+.must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
+.fiche ul { margin: 3px 0 4px; padding-left: 17px; }
+.fiche li { margin: 2.5px 0; }
+h2.sec { font-size: 12.5pt; color: #1e3a8a; margin: 15px 0 8px; padding-bottom: 4px; border-bottom: 1.5px solid #dbeafe; break-after: avoid; }
+h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%; background: #2563eb; color: #fff; text-align: center; font-size: 10pt; line-height: 21px; margin-right: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 6px 0; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 6px 0; }
+.box { border-radius: 9px; padding: 8px 11px 5px; border: 1.3px solid; break-inside: avoid; }
+.box h3 { margin: 0 0 3px; font-size: 10pt; }
+.blue { background: #eff6ff; border-color: #93c5fd; } .blue h3 { color: #1d4ed8; }
+.green { background: #f0fdf4; border-color: #86efac; } .green h3 { color: #15803d; }
+.red { background: #fef2f2; border-color: #fca5a5; } .red h3 { color: #b91c1c; }
+.violet { background: #f5f3ff; border-color: #c4b5fd; } .violet h3 { color: #6d28d9; }
+.orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
+.teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
+.grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+.fiche tr { break-inside: avoid; }
+.fiche tr:nth-child(even) td { background: #f8fafc; }
+.fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
+.fig svg { max-width: 100%; }
+.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
+.pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
+.pieges b { color: #fde68a; }
+.pieges .r { color: #fca5a5; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
+.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.nb { break-inside: avoid; }
+
+body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
+.bar{position:sticky;top:0;z-index:5;background:#1b1e4b;border-bottom:3px solid #d9b45b;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;font:700 15px "Texte",system-ui,sans-serif}
+.bar a{color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #5a5f9e}.bar a:hover{border-color:#f7bdd2;color:#f7bdd2}.bar a.go{background:#b3264f;border-color:#b3264f;margin-left:auto}.bar a.go:hover{color:#fff;background:#8f1c3e}.bar a:focus-visible{outline:2px solid #f7bdd2;outline-offset:2px}
+.fiche{max-width:760px;margin:26px auto 60px;padding:26px;background:#fff;border-radius:18px;box-shadow:0 14px 44px rgba(35,37,77,.13);zoom:1.2}
+.fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
+.fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
+@media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-329.pdf" download>Télécharger le PDF</a></nav><main class="fiche"><header class="top"><div><h1>Item 329 · Transfusion sanguine</h1>
+<div class="sub">Groupes et compatibilité · globules rouges, plaquettes, plasma · seuils · du bon au lit du malade · accidents</div></div>
+<div class="ref">Collège SFH<br>5<sup>e</sup> éd. 2024<br>item 329</div></header>
+<div class="legend"><span class="A">A</span> rang A &nbsp; <span class="B">B</span> rang B &nbsp;·&nbsp; CGR = concentré de globules rouges · RAI = recherche d'agglutinines irrégulières &nbsp;·&nbsp; Liens : 213 (anémie) · 214 (thrombopénie) · 330</div>
+<div class="must"><h2>🎯 Ce qu'il faut absolument savoir</h2><ul>
+<li>Globules rouges : donneur universel <b>O</b>. Plasma : donneur universel <b>AB</b>. <span class="r">C'est l'inverse.</span></li>
+<li>Avant un CGR : <b>2 déterminations</b> du groupe ABO-RhD et du phénotype RH-KEL1, + <b>RAI de moins de 3 jours</b>.</li>
+<li><b>Contrôle ultime au lit</b>, en 2 temps : <b>identité</b>, puis <b>compatibilité ABO</b>. Obligatoire, même en urgence.</li>
+<li>Seuils adulte : <b>70 g/L</b>, <b>80 g/L</b> si cœur malade, <b>100 g/L</b> si mauvaise tolérance.</li>
+<li><b>1 CGR = +10 g/L</b>. <b>Un seul à la fois</b> hors urgence.</li>
+<li>Première cause de décès : <b>TACO</b>, l'œdème pulmonaire de <b>surcharge</b>.</li>
+<li>Tout signe anormal → <span class="r">ARRÊTER, garder la voie veineuse</span>, vérifier l'identité, prévenir l'hémovigilance.</li>
+<li><b>RAI 1 à 3 mois après</b> : chercher une allo-immunisation.</li></ul></div>
+
+<h2 class="sec"><span class="n">1</span>Les groupes <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="196" viewBox="0 0 690 196" font-family="DejaVu Sans" font-size="10">
+<defs><marker id="tr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#dc2626"/></marker><marker id="tp" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#ca8a04"/></marker></defs>
+<rect x="5" y="5" width="335" height="186" rx="14" fill="#fef2f2" stroke="#dc2626"/><text x="172" y="25" text-anchor="middle" font-weight="bold" font-size="12" fill="#b91c1c">GLOBULES ROUGES</text>
+<rect x="350" y="5" width="335" height="186" rx="14" fill="#fefce8" stroke="#ca8a04"/><text x="517" y="25" text-anchor="middle" font-weight="bold" font-size="12" fill="#a16207">PLASMA</text>
+<g text-anchor="middle" font-weight="bold" font-size="14"><g fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"><circle cx="172" cy="54" r="19"/><circle cx="82" cy="104" r="19"/><circle cx="262" cy="104" r="19"/><circle cx="172" cy="154" r="19"/></g><text x="172" y="59">O</text><text x="82" y="109">A</text><text x="262" y="109">B</text><text x="172" y="159">AB</text>
+<g fill="#fef08a" stroke="#a16207" stroke-width="1.5"><circle cx="517" cy="54" r="19"/><circle cx="427" cy="104" r="19"/><circle cx="607" cy="104" r="19"/><circle cx="517" cy="154" r="19"/></g><text x="517" y="59">AB</text><text x="427" y="109">A</text><text x="607" y="109">B</text><text x="517" y="159">O</text></g>
+<g stroke="#dc2626" stroke-width="2.2" marker-end="url(#tr)"><path d="M154 64L104 90"/><path d="M190 64L240 90"/><path d="M172 75V130"/><path d="M100 114L150 142"/><path d="M244 114L194 142"/></g><g stroke="#ca8a04" stroke-width="2.2" marker-end="url(#tp)"><path d="M499 64L449 90"/><path d="M535 64L585 90"/><path d="M517 75V130"/><path d="M445 114L495 142"/><path d="M589 114L539 142"/></g>
+<text x="172" y="186" text-anchor="middle" fill="#64748b">ne pas apporter l'antigène</text><text x="517" y="186" text-anchor="middle" fill="#64748b">ne pas apporter l'anticorps</text></svg></div>
+<div class="grid2"><div class="box blue"><h3>ABO : anticorps naturels</h3>Présents <b>toujours</b>, sans contact préalable, et très hémolysants.<br>A : anti-B · B : anti-A · O : les deux · AB : aucun.<br>Fréquence : A 45 %, O 43 %, B 9 %, AB 3 %.</div>
+<div class="box violet"><h3>Les autres : anticorps immuns</h3>Ils apparaissent après <b>transfusion, grossesse ou greffe</b>.<br><b>RH</b> : D (le plus immunogène), C, E, c, e · <b>KEL1</b> · Duffy, Kidd, MNS.<br>RhD positif : 85 % des Européens.<br>On les cherche par la <b>RAI</b>.</div></div>
+<table><tr><th>Compatibilité</th><th>Pour qui</th></tr>
+<tr><td><b>ABO</b></td><td class="r">Tout le monde, toujours</td></tr>
+<tr><td><b>RhD, puis RH et KEL1</b></td><td><b>Obligatoire</b> : femme avant la ménopause, patient avec anticorps. <b>Recommandé</b> : polytransfusés</td></tr>
+<tr><td><b>Phénotype étendu</b></td><td>Anticorps connu. Recommandé chez le <b>drépanocytaire</b></td></tr>
+<tr><td><b>Épreuve de compatibilité</b></td><td><b>RAI positive, aujourd'hui ou autrefois</b>, drépanocytose</td></tr></table>
+
+<h2 class="sec"><span class="n">2</span>Les produits et leurs seuils <span class="A">A</span> <span class="B">B</span></h2>
+<div class="grid3"><div class="box red"><h3>🩸 Globules rouges</h3>42 jours, entre <b>2 et 6 °C</b><br><br><b>&lt; 70 g/L</b> : cas général<br><b>&lt; 80 g/L</b> : cœur, chimiothérapie, chirurgie<br><b>&lt; 100 g/L</b> : mauvaise tolérance<br><br>Durée : 1 h 30 à 2 h<br><span class="r">Pas pour une carence en fer ou B12 bien tolérée</span></div>
+<div class="box orange"><h3>🟡 Plaquettes</h3>7 jours, <b>20 à 24 °C, en agitation</b><br><br><b>&lt; 10 G/L</b> : prévention, moelle en panne<br><b>&lt; 20</b> : fièvre, infection<br><b>&lt; 50</b> : geste, CIVD, ponction lombaire<br><b>&lt; 80</b> : péridurale<br><b>&lt; 100</b> : cerveau, œil<br><br><span class="r">Pas dans le PTT ni la thrombopénie à l'héparine</span></div>
+<div class="box teal"><h3>💧 Plasma</h3>Congelé à <b>−25 °C</b><br><br>10 à 20 mL/kg<br>Hémorragie avec TP bas, transfusion massive, <b>CIVD</b>, <b>échanges plasmatiques du PTT</b><br><br><span class="r">Pas en prévention, pas pour remplir</span></div></div>
+<div class="cap">CIVD = coagulation intravasculaire disséminée · PTT = purpura thrombotique thrombocytopénique · TP = taux de prothrombine</div>
+<div class="box grey nb" style="margin-top:8px"><b>Transformations</b> : <b>déleucocyté</b> = tous les produits en France · <b>irradié</b> = CGR pour greffe de moelle, déficit immunitaire profond, don dans la famille (évite la réaction du greffon contre l'hôte) · <b>déplasmatisé</b> = allergie grave répétée.<br><b>Dépisté à chaque don</b> : VIH, hépatites B, C et E, HTLV (virus T-lymphotrope humain), syphilis.</div>
+
+<h2 class="sec"><span class="n">3</span>Le parcours, étape par étape <span class="A">A</span></h2>
+<div class="fig"><svg width="690" height="172" viewBox="0 0 690 172" font-family="DejaVu Sans" font-size="9.7">
+<g><rect x="5" y="5" width="163" height="162" rx="12" fill="#eff6ff" stroke="#2563eb"/><text x="86" y="24" text-anchor="middle" font-weight="bold" fill="#1d4ed8">① AVANT</text><text x="14" y="44">Information,</text><text x="14" y="58"><tspan font-weight="bold">consentement</tspan></text><text x="14" y="78">Groupe : <tspan font-weight="bold">2 prélèvements</tspan></text><text x="14" y="92">à 2 moments distincts</text><text x="14" y="112">RAI &lt; <tspan font-weight="bold">3 jours</tspan></text><text x="14" y="126">(21 si rien depuis 6 mois)</text><text x="14" y="146">Ordonnance avec</text><text x="14" y="160">indication et seuil</text>
+<rect x="177" y="5" width="163" height="162" rx="12" fill="#f5f3ff" stroke="#7c3aed"/><text x="258" y="24" text-anchor="middle" font-weight="bold" fill="#6d28d9">② RÉCEPTION</text><text x="186" y="44">Vérifier le colis</text><text x="186" y="64">Passer dans les <tspan font-weight="bold">6 heures</tspan></text><text x="186" y="84">Ne pas remettre</text><text x="186" y="98">au frigo du service</text><text x="186" y="122">Constantes de départ :</text><text x="186" y="136">pouls, tension,</text><text x="186" y="150">température, saturation</text>
+<rect x="349" y="5" width="163" height="162" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/><text x="430" y="24" text-anchor="middle" font-weight="bold" fill="#b91c1c">③ AU LIT</text><text x="358" y="44" font-weight="bold">Contrôle ultime</text><text x="358" y="64">1. <tspan font-weight="bold">Identité</tspan> : le patient</text><text x="358" y="78">la dit, papiers, poche</text><text x="358" y="98">2. <tspan font-weight="bold">Carte ABO</tspan> : patient</text><text x="358" y="112">et poche (CGR)</text><text x="358" y="134" fill="#b91c1c">Même personne, une</text><text x="358" y="148" fill="#b91c1c">poche à la fois</text>
+<rect x="521" y="5" width="164" height="162" rx="12" fill="#f0fdf4" stroke="#16a34a"/><text x="603" y="24" text-anchor="middle" font-weight="bold" fill="#15803d">④ PENDANT, APRÈS</text><text x="530" y="44">Rester <tspan font-weight="bold">15 minutes</tspan></text><text x="530" y="58">Débit lent au début</text><text x="530" y="78">Surveiller jusqu'à 2 h après</text><text x="530" y="98">Garder la poche <tspan font-weight="bold">4 h</tspan></text><text x="530" y="118">Traçabilité</text><text x="530" y="138">Informer le patient</text><text x="530" y="158"><tspan font-weight="bold">RAI à 1-3 mois</tspan></text></g></svg></div>
+<div class="box red nb"><h3>⏱️ L'urgence</h3>
+<b>Vitale immédiate</b> (sans délai) : <b>O RhD négatif, KEL1 négatif</b> pour la femme avant la ménopause, <b>O RhD positif</b> pour les autres. Plasma AB.<br>
+<b>Vitale</b> (moins de 30 min) : groupe compatible, sans RAI.<br>
+<b>Relative</b> (2 à 3 h) : tout le bilan est fait.<br>
+<span class="r">Prélever avant de transfuser. Le contrôle ultime se fait toujours.</span></div>
+
+<h2 class="sec"><span class="n">4</span>Ça se passe mal <span class="A">A</span></h2>
+<div class="box red nb"><b>Les gestes communs</b> : ① <b>arrêter</b> ② <b>garder la voie</b> ③ appeler ④ constantes, couleur des urines ⑤ <b>revérifier identité et groupe</b> ⑥ récupérer la poche ⑦ prélever : hémolyse, Coombs, groupe, RAI, <b>hémocultures</b> ⑧ <b>déclarer</b> à l'hémovigilance (sous 8 h).</div>
+<table><tr><th style="width:23%">Accident</th><th>Tableau</th><th style="width:33%">Que faire</th></tr>
+<tr><td><b class="r">Hémolyse ABO</b></td><td>Dès les premiers mL : fièvre, <b>douleurs lombaires</b>, choc, <b>urines porto</b>, saignement en nappe. Erreur d'identité le plus souvent</td><td>Réanimation, rein, CIVD. L'<b>autre patient</b> est peut-être en danger aussi</td></tr>
+<tr><td><b class="r">Infection bactérienne</b></td><td>Fièvre <b>&gt; 39 °C</b> (+2 °C), frissons, <b>choc</b>, diarrhée</td><td>Hémocultures, poche en culture, <b>antibiotiques</b></td></tr>
+<tr><td><b>Réaction fébrile</b></td><td>+1 à 2 °C, sans gravité. <b>Diagnostic d'élimination</b></td><td>Paracétamol, reprise prudente</td></tr>
+<tr><td><b>Allergie</b></td><td>Urticaire, prurit, <b>sans fièvre</b>. Parfois Quincke, choc</td><td>Antihistaminique. <b>Adrénaline</b> si anaphylaxie</td></tr></table>
+<h3 style="margin:10px 0 4px;color:#1d4ed8">Il est essoufflé : surcharge ou lésion ?</h3>
+<table><tr><th style="width:23%"></th><th>TACO : surcharge</th><th>TRALI : lésion du poumon</th></tr>
+<tr><td><b>Délai</b></td><td>Jusqu'à 12 h</td><td>Jusqu'à <b>6 h</b></td></tr>
+<tr><td><b>Tension</b></td><td class="r"><b>Haute</b></td><td class="r"><b>Basse</b></td></tr>
+<tr><td><b>Fièvre</b></td><td>Rare</td><td><b>Fréquente</b></td></tr>
+<tr><td><b>Surcharge</b></td><td>Jugulaires, gros cœur, <b>BNP haut</b></td><td>Non, BNP bas</td></tr>
+<tr><td><b>Diurétiques</b></td><td><b class="g">Efficaces</b></td><td>Inutiles</td></tr>
+<tr><td><b>Terrain, cause</b></td><td>Âge, cœur, rein, enfant</td><td>Anticorps du donneur (femme ayant eu des enfants)</td></tr></table>
+<div class="cap">TACO = surcharge circulatoire associée à la transfusion · TRALI = lésion pulmonaire aiguë liée à la transfusion · BNP = peptide natriurétique de type B</div>
+<div class="box orange nb" style="margin-top:8px"><h3>Plus tard</h3>
+<b>Hémolyse retardée</b> : 5 à 10 jours, fièvre, ictère, hémoglobine qui redescend. Un ancien anticorps s'est réveillé.<br>
+<b>Purpura post-transfusionnel</b> : 5 à 12 jours, plaquettes effondrées, anti-HPA-1a (antigène plaquettaire humain 1a).<br>
+<b>Réaction du greffon contre l'hôte</b> : immunodéprimé, presque toujours mortelle, évitée par l'irradiation.<br>
+<b>Surcharge en fer</b> : dès <b>20 CGR</b> cumulés. Chélateur, surveiller cœur et foie.<br>
+<b>Virus</b> : risque devenu infime (VIH : environ 1 don sur 5 millions).</div>
+<div class="pieges"><h3>🧠 Pièges EDN</h3>
+<b>« Un anticorps un jour, un anticorps toujours »</b> : RAI négative aujourd'hui, on respecte quand même l'ancien.<br>
+<b>Drépanocytaire qui s'aggrave après transfusion</b> : <span class="r">ne pas retransfuser</span>, penser hémolyse retardée, appeler un expert.<br>
+<b>Transfuser des plaquettes RhD+ à une femme jeune RhD−</b> : immunoglobulines anti-D.<br>
+<b>Plaquettes inefficaces</b> : d'abord fièvre, rate, dose. Ensuite anticorps anti-HLA (antigènes des leucocytes humains).<br>
+<b>Refus de transfusion</b> : informer, respecter, tracer. Chez l'adulte en danger vital, situation à discuter collégialement.<br>
+<b>Alternatives</b> : fer, érythropoïétine avant chirurgie, <b>acide tranexamique</b>, récupération du sang.</div>
+<div class="abrev"><h3>🔤 Abréviations</h3><b>BNP</b> peptide natriurétique de type B · <b>CGR</b> concentré de globules rouges · <b>CIVD</b> coagulation intravasculaire disséminée · <b>HLA</b> antigènes des leucocytes humains · <b>HPA</b> antigène plaquettaire humain · <b>HTLV</b> virus T-lymphotrope humain · <b>PTT</b> purpura thrombotique thrombocytopénique · <b>RAI</b> recherche d'agglutinines irrégulières · <b>TACO</b> surcharge circulatoire associée à la transfusion · <b>TP</b> taux de prothrombine · <b>TRALI</b> lésion pulmonaire aiguë liée à la transfusion · <b>VIH</b> virus de l'immunodéficience humaine</div>
+<div class="src">Source : Collège d'Hématologie (SFH), 5<sup>e</sup> éd. 2024, item 329 · délai de déclaration, refus de transfusion : notions classiques ajoutées · Fiches D1 2026-2027</div>
+</main></body></html>
