@@ -6,13 +6,13 @@
 .o { color: #c2410c; font-weight: bold; }
 .bl { color: #1d4ed8; font-weight: bold; }
 .g { color: #15803d; font-weight: bold; }
-.ab { color: #64748b; font-size: 8.6pt; }
+.ab { color: #64748b; font-size: max(8.6pt, var(--mini, 0px)); }
 header.top { background: linear-gradient(120deg, #1e3a8a, #2563eb); color: #fff; border-radius: 12px; padding: 14px 18px 12px; display: flex; justify-content: space-between; gap: 14px; }
 header.top h1 { margin: 0 0 4px; font-size: 19pt; line-height: 1.2; }
-header.top .sub { font-size: 8.8pt; opacity: .92; }
-header.top .ref { font-size: 8pt; text-align: right; opacity: .9; min-width: 105px; }
-.legend { font-size: 8pt; color: #475569; margin: 6px 2px 10px; }
-.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: 7.5pt; border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
+header.top .sub { font-size: max(8.8pt, var(--mini, 0px)); opacity: .92; }
+header.top .ref { font-size: max(8pt, var(--mini, 0px)); text-align: right; opacity: .9; min-width: 105px; }
+.legend { font-size: max(8pt, var(--mini, 0px)); color: #475569; margin: 6px 2px 10px; }
+.A, .B { display: inline-block; color: #fff; font-weight: bold; font-size: max(7.5pt, var(--mini, 0px)); border-radius: 4px; padding: 0 5px; margin-right: 3px; vertical-align: 1px; }
 .A { background: #dc2626; } .B { background: #f59e0b; }
 .must { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 10px; padding: 9px 14px 6px; margin-bottom: 12px; }
 .must h2 { color: #b45309; font-size: 11pt; margin: 0 0 4px; }
@@ -31,21 +31,21 @@ h2.sec .n { display: inline-block; width: 21px; height: 21px; border-radius: 50%
 .orange { background: #fff7ed; border-color: #fdba74; } .orange h3 { color: #c2410c; }
 .teal { background: #f0fdfa; border-color: #5eead4; } .teal h3 { color: #0f766e; }
 .grey { background: #f8fafc; border-color: #cbd5e1; } .grey h3 { color: #334155; }
-.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 8.8pt; break-inside: avoid; }
-.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: 8.6pt; }
+.fiche table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: max(8.8pt, var(--mini, 0px)); break-inside: avoid; }
+.fiche th { background: #1e293b; color: #fff; text-align: left; padding: 5px 7px; font-size: max(8.6pt, var(--mini, 0px)); }
 .fiche td { padding: 5px 7px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
 .fiche tr { break-inside: avoid; }
 .fiche tr:nth-child(even) td { background: #f8fafc; }
 .fig { text-align: center; margin: 8px 0 4px; break-inside: avoid; }
 .fig svg { max-width: 100%; }
-.cap { font-size: 7.8pt; color: #64748b; text-align: center; margin-top: 2px; }
+.cap { font-size: max(7.8pt, var(--mini, 0px)); color: #64748b; text-align: center; margin-top: 2px; }
 .pieges { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 9px 14px; margin-top: 12px; break-inside: avoid; }
 .pieges h3 { margin: 0 0 3px; color: #fde68a; font-size: 10pt; }
 .pieges b { color: #fde68a; }
 .pieges .r { color: #fca5a5; }
-.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: 8.4pt; break-inside: avoid; }
+.abrev { background: #f1f5f9; border-radius: 9px; padding: 7px 12px; margin-top: 10px; font-size: max(8.4pt, var(--mini, 0px)); break-inside: avoid; }
 .abrev h3 { margin: 0 0 2px; font-size: 9.4pt; color: #334155; }
-.src { font-size: 7.6pt; color: #94a3b8; text-align: center; margin-top: 8px; }
+.src { font-size: max(7.6pt, var(--mini, 0px)); color: #94a3b8; text-align: center; margin-top: 8px; }
 .nb { break-inside: avoid; }
 
 body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px/320px}
@@ -55,7 +55,7 @@ body{margin:0;background:#fbf4ee url(../assets/branche.svg) no-repeat right 58px
 .fiche header.top{background:linear-gradient(120deg,#1b1e4b,#4a2a63 70%,#b3264f)}.fiche header.top h1{font-family:"Titre",Georgia,serif}
 .fiche h2.sec{color:#1b1e4b;border-color:#f7bdd2}.fiche h2.sec .n{background:#b3264f}
 @media (max-width:900px){.fiche{margin:14px 10px 40px;padding:14px;zoom:1.12;border-radius:14px}.fiche .grid2,.fiche .grid3{grid-template-columns:minmax(0,1fr)}.fiche .fig{overflow-x:auto;text-align:left}.fiche .fig svg{max-width:none;min-width:600px}.fiche header.top{display:block}.fiche header.top .ref{text-align:left;margin-top:6px}.fiche table{display:block;overflow-x:auto}body{background-size:200px}}
-@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-329.pdf" download>Télécharger le PDF</a></nav><main class="fiche"><header class="top"><div><h1>Item 329 · Transfusion sanguine</h1>
+@media print{.bar{display:none}.fiche{zoom:1;box-shadow:none}}@media screen{:root{--mini:12px}}</style></head><body><nav class="bar"><a href="../index.html">← Bureau des enquêtes</a><a href="item-329.pdf" download>Télécharger le PDF</a></nav><main class="fiche"><header class="top"><div><h1>Item 329 · Transfusion sanguine</h1>
 <div class="sub">Groupes et compatibilité · globules rouges, plaquettes, plasma · seuils · du bon au lit du malade · accidents</div></div>
 <div class="ref">Collège SFH<br>5<sup>e</sup> éd. 2024<br>item 329</div></header>
 <div class="legend"><span class="A">A</span> rang A &nbsp; <span class="B">B</span> rang B &nbsp;·&nbsp; CGR = concentré de globules rouges · RAI = recherche d'agglutinines irrégulières &nbsp;·&nbsp; Liens : 213 (anémie) · 214 (thrombopénie) · 330</div>
